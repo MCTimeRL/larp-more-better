@@ -379,3 +379,5 @@ Aircraft: fire (RB)	飞行：开火 (RB)
 Pilot seat only: fire the aircraft's weapons (sends RB, the game's aircraft scheme). Unbound by default (Classic PC profile: Space, Num0).	仅驾驶座：发射飞行器武器（发送 RB，游戏原生飞行方案）。默认不绑定（经典 PC 配置：空格、小键盘 0）。
 Aircraft: landing gear (L3)	飞行：起落架 (L3)
 Pilot seat only: landing gear (sends Left Stick click). Unbound by default (Classic PC profile: G).	仅驾驶座：起落架（发送左摇杆按下）。默认不绑定（经典 PC 配置：G）。
+Volumetrics quality	体积效果品质
+Quality of volumetric effects (fog, light shafts).	体积效果（雾气、体积光）的品质。
