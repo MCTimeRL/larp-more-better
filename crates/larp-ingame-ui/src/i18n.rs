@@ -63,6 +63,14 @@ pub fn write_tf(
     out.write_str(rest)
 }
 
+/// Fills a translated template into a new `String` (for non-hot paths such as
+/// the classic text menu).
+pub fn tf(template: &str, args: &[&dyn core::fmt::Display]) -> String {
+    let mut out = String::new();
+    let _ = write_tf(&mut out, template, args);
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
