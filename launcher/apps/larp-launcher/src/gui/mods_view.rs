@@ -437,7 +437,9 @@ impl AppState {
         } else {
             ""
         };
-        let sub_line = format!("{}{} · {}", entry.display_dir, badge, entry.description);
+        let badge = larp_ui::i18n::tr(badge);
+        let desc = larp_ui::i18n::tr(&entry.description);
+        let sub_line = format!("{}{} · {}", entry.display_dir, badge.as_ref(), desc.as_ref());
         let sub_fit = fit(p, &sub_line, 474., 16.5);
         label(p, &sub_fit, r.x + 16., r.y + 52., 16.5, SUB.alpha(alpha));
 
@@ -598,8 +600,8 @@ impl AppState {
                 label(p, &name_fit, ir.x + 18., ir.y + 32., 18., WHITE);
                 let meta = format!(
                     "{} · {} · {}",
-                    sel.kind.pill(),
-                    if sel.enabled { "Enabled" } else { "Disabled" },
+                    larp_ui::i18n::tr(sel.kind.pill()).as_ref(),
+                    larp_ui::i18n::tr(if sel.enabled { "Enabled" } else { "Disabled" }).as_ref(),
                     legacy_cache::readable(sel.size_bytes)
                 );
                 let meta_fit = fit(p, &meta, SIDE_W - 36., 16.5);
@@ -611,7 +613,8 @@ impl AppState {
                     16.5,
                     if sel.enabled { CYAN } else { SUB },
                 );
-                let loc = format!("Folder: {}  ({})", sel.display_dir, sel.loader);
+                let loader = larp_ui::i18n::tr(&sel.loader);
+                let loc = format!("Folder: {}  ({})", sel.display_dir, loader.as_ref());
                 let loc_fit = fit(p, &loc, SIDE_W - 36., 16.5);
                 label(p, &loc_fit, ir.x + 18., ir.y + 84., 16.5, SUB);
                 if rem_h >= 168. {

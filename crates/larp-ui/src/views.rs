@@ -323,8 +323,9 @@ impl<'a> Painter<'a> {
     }
 
     pub fn measure(&mut self, s: &str, token: TypeToken, tabular: bool) -> f32 {
+        let s = crate::i18n::tr(s);
         let px = self.text_px(token);
-        self.text.measure(s, weight(token), px, tabular) / self.s
+        self.text.measure(s.as_ref(), weight(token), px, tabular) / self.s
     }
 
     pub fn text(
@@ -336,6 +337,8 @@ impl<'a> Painter<'a> {
         color: Rgba,
         tabular: bool,
     ) -> f32 {
+        let s = crate::i18n::tr(s);
+        let s = s.as_ref();
         let px = self.text_px(token);
         let clip = self.clip();
         let (ox, oy) = (self.tx(x).round(), self.ty(baseline).round());
@@ -391,6 +394,53 @@ impl<'a> Painter<'a> {
         token: TypeToken,
         mut line: impl FnMut(&mut Self, &str, usize),
     ) -> usize {
+        let translated = crate::i18n::tr(s);
+        let s = translated.as_ref();
+        if s.chars().any(crate::i18n::is_wide) {
+            let mut start = 0usize;
+            let mut n = 0usize;
+            for (idx, ch) in s.char_indices() {
+                if idx == start {
+                    continue;
+                }
+                let end = idx + ch.len_utf8();
+                if self.measure(&s[start..end], token, false) <= max_w {
+                    continue;
+                }
+                let mut cut = idx;
+                if ch.is_ascii_alphanumeric() {
+                    let mut back = idx;
+                    while back > start {
+                        let Some(prev) = s[..back].chars().next_back() else { break };
+                        if prev.is_ascii_alphanumeric() || matches!(prev, '_' | '-' | '.' | '/') {
+                            back -= prev.len_utf8();
+                        } else {
+                            break;
+                        }
+                    }
+                    if back > start {
+                        cut = back;
+                    }
+                }
+                let mut trimmed = cut;
+                while trimmed > start && s[start..trimmed].ends_with(' ') {
+                    trimmed -= 1;
+                }
+                if trimmed > start {
+                    line(self, &s[start..trimmed], n);
+                    n += 1;
+                }
+                start = cut;
+                while start < s.len() && s[start..].starts_with(' ') {
+                    start += 1;
+                }
+            }
+            if start < s.len() {
+                line(self, &s[start..], n);
+                n += 1;
+            }
+            return n;
+        }
         let mut start = 0usize;
         let mut end = 0usize;
         let mut n = 0usize;

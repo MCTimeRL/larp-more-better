@@ -46,7 +46,8 @@ pub(super) fn label(p: &mut Painter, s: &str, x: f32, y: f32, size: f32, c: Rgba
     p.text(s, x, y, ty(size), c, false);
 }
 pub(super) fn fit(p: &mut Painter, s: &str, w: f32, size: f32) -> String {
-    let mut t = s.chars().take(150).collect::<String>();
+    let translated = larp_ui::i18n::tr(s);
+    let mut t = translated.chars().take(150).collect::<String>();
     if p.measure(&t, ty(size), false) > w {
         while p.measure(&t, ty(size), false) > w - 22. && !t.is_empty() {
             t.pop();
@@ -1342,7 +1343,11 @@ impl AppState {
             let mut top = r.y + 113. + about_h;
             for (id, name, truth) in frontier::pipeline_features(&self.pipeline) {
                 if Self::guard_for_row(row.key).contains(&id) {
-                    let status = format!("{name} · {}", truth.effective);
+                    let status = format!(
+                        "{} · {}",
+                        larp_ui::i18n::tr(name).as_ref(),
+                        larp_ui::i18n::tr(&truth.effective).as_ref()
+                    );
                     let value = fit(p, &status, SIDE_W - 40., 15.);
                     label(p, &value, r.x + 20., top, 15., CYAN);
                     top += 26.;
@@ -1516,7 +1521,7 @@ impl AppState {
                     "Raise to {} MB · {}",
                     r.target,
                     r.last_read.map_or_else(
-                        || "now 512 MB (default)".to_string(),
+                        || larp_ui::i18n::tr("now 512 MB (default)").into_owned(),
                         |v| format!("now {v} MB")
                     )
                 ),
@@ -1542,7 +1547,7 @@ impl AppState {
         let ver_line = format!(
             "Installed {} · Channel: {}",
             updater::format_display_version(&self.version),
-            updater::UpdateChannel::parse(&self.cfg.updates.channel).label()
+            larp_ui::i18n::tr(updater::UpdateChannel::parse(&self.cfg.updates.channel).label()).as_ref()
         );
         let ver_fit = fit(p, &ver_line, r.w - 40., 15.);
         label(p, &ver_fit, r.x + 20., r.y + 62., 15., SUB);
@@ -1662,7 +1667,7 @@ impl AppState {
         let cache_size = if self.cache_bytes > 0 {
             legacy_cache::readable(self.cache_bytes)
         } else {
-            "Empty".into()
+            larp_ui::i18n::tr("Empty").into_owned()
         };
         let cache = format!("{cache_size} · {}", self.cache_dir().display());
         let overrides = self.cfg.overrides.len();
@@ -1869,17 +1874,18 @@ impl AppState {
         let size_str = if self.cache_bytes > 0 {
             legacy_cache::readable(self.cache_bytes)
         } else {
-            "Empty (0 B)".into()
+            larp_ui::i18n::tr("Empty (0 B)").into_owned()
         };
         let heading = format!(
             "{} · {size_str}",
-            if portable {
+            larp_ui::i18n::tr(if portable {
                 "Portable folder (beside launcher)"
             } else if custom {
                 "Custom folder"
             } else {
                 "Default folder"
-            }
+            })
+            .as_ref()
         );
         label(p, &heading, r.x + 20., r.y + 32., 15., SUB);
         let t = fit(p, &dir.display().to_string(), r.w - 40., 18.);
