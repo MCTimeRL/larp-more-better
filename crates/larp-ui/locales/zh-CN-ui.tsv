@@ -9,6 +9,8 @@
  · Dual Copy	 · 双份副本
  · Reflex {0} fps cap	 · Reflex {0} 帧率上限
  · Shadowed	 · 被遮蔽
+ · old xinput backed up	 · 旧 xinput 已备份
+ · vise-mnk.asi paused for LMB KB&M	 · 已为 LMB 键鼠暂停 vise-mnk.asi
 (clamped)	（已限制）
 (no pagefile)	（无页面文件）
 (no value)	（无值）
@@ -66,6 +68,7 @@
 300 nits	300 尼特
 350 nits	350 尼特
 360° RS	360° 右摇杆
+3x and higher need the MFG Unlocker enabled and Frame Warp off on RTX 40	RTX 40 上使用 3x 及以上需要开启 MFG 解锁器并关闭帧扭曲
 3× or more under a 60 FPS cap leaves 20 or fewer real frames a second, which feels sluggish.	在 60 帧上限下开启 3× 或更高时，真实帧率只剩 20 帧或更低，操作会显得迟钝。
 400 nits	400 尼特
 450 nits	450 尼特
@@ -110,9 +113,13 @@ Accent	强调色
 Accent Text	强调色上的文字
 Access violation. Try the last working settings.	访问冲突。请尝试上次可用设置。
 Accessory texture limit	配饰纹理上限
+Achievement #{0}	成就 #{0}
+Achievement Unlocked	成就已解锁
+Achievement Unlocked · {0}G	成就已解锁 · {0}G
 Achievements	成就
 Achievements · Custom Catalog	成就 · 自定义目录
 Achievements · {0} / {1} ({2} G)	成就 · {0} / {1}（{2} G）
+Acquire all 8 purchasable garages.	买下全部 8 间可购买的车库。
 Action failed: {0}	操作失败：{0}
 Active	已启用
 Active v{0}	已启用 v{0}
@@ -189,6 +196,7 @@ Aims from cars and boats without braking or opening the Weapon Wheel (RMB by def
 Aims with direct mouse input, without controller-style acceleration.	直接使用鼠标原始输入瞄准，不应用手柄加速。
 Air B	飞行器 B
 Air RB	飞行 RB
+Air Support	空中支援
 Air X	飞行器 X
 Aircraft	飞行器
 Aircraft Bumper Yaw	肩键控制飞行器偏航
@@ -220,9 +228,12 @@ Aircraft: throttle down / descend	飞行：收油门 / 下降
 Aircraft: throttle up / climb	飞行：加大油门 / 爬升
 Aircraft: yaw left (X)	飞行：左偏航 (X)
 Aircraft: yaw right (B)	飞行：右偏航 (B)
+Airspace Ace	空域王牌
 All	全部
 All ({0})	全部（{0}）
 All 14 CSS Tokens	全部 14 项 CSS 颜色
+All Achievements Unlocked · Mythic	已解锁全部成就 · 神话
+All Bets In	孤注一掷
 All Files	所有文件
 All Runtimes Verified	所有运行库均已校验
 All Settings (Full Menu)	所有设置（完整菜单）
@@ -240,6 +251,7 @@ Allows full strength for adaptive trigger effects.	允许自适应扳机效果�
 Allows the graphics driver to prepare work in the background.	允许显卡驱动在后台准备工作。
 Already configured	已配置完成
 Already in Steam · Add again	已在 Steam 中 · 再次添加
+Already up to date (checked {0} source{1})	已是最新（检查了 {0} 个来源）
 Also accelerates with keyboard vehicle controls.	开启键盘载具控制时也可加速。
 Also bound to {0}	此键还用于：{0}
 Also brakes with keyboard vehicle controls.	开启键盘载具控制时也可刹车。
@@ -260,6 +272,8 @@ An explicit resolution sets aspect and UI itself.	手动选择分辨率后，宽
 Another bin\xinput1_4.dll is present — Install VISE backs it up safely.	存在另一个 bin\xinput1_4.dll — 安装 VISE 会安全地备份它。
 Another launcher operation is in progress	启动器正在执行其他操作
 App	应用
+AppData ({0})	AppData（{0}）
+AppData mods	AppData mods
 Appearance	外观
 Appearance & Language	外观与语言
 Appearance & Theme	外观与主题
@@ -294,8 +308,11 @@ Applying update & preserving user files…	正在应用更新并保留用户文�
 Applying…	正在应用…
 Approx. VRAM fit	显存占用估算
 Arabic	阿拉伯语
+Arsenal Ready	军火就绪
 Asked: {0}. Restart the game to use it.	已请求：{0}。重启游戏后生效。
 Aspect ratio	宽高比
+Assemble a custom outfit across every apparel slot.	为每个服饰部位搭配一套自定义服装。
+Assemble all 3 collectible card sets.	集齐全部 3 套收藏卡牌。
 Async Compute Queue	异步计算队列
 Async compute	异步计算队列
 Asynchronous compute	异步计算
@@ -313,6 +330,7 @@ Auto (1.5 s)	自动（1.5 秒）
 Auto (1.5s)	自动（1.5 秒）
 Auto (2.40)	自动（2.40）
 Auto (Desktop)	自动（桌面分辨率）
+Auto (EDID)	自动（EDID）
 Auto (PC)	自动（PC）
 Auto (VRR)	自动（VRR）
 Auto (VRR) caps just under a variable refresh range.	自动（VRR）会将帧率限制在可变刷新范围略下方。
@@ -373,6 +391,7 @@ BALANCED	平衡
 Back	返回
 Back / Brake (LS Down)	后退 / 刹车（LS 下）
 Back up now	立即备份
+Backcountry Tracker	荒野追踪者
 Background FPS	后台帧率
 Background compilation	后台编译
 Background frame rate	后台帧率
@@ -387,7 +406,10 @@ Base	基础背景
 Base horizontal field of view at 16:9. Zoom still works.	16:9 下的基础水平视野角度。仍可正常变焦。
 Batch copies	批量复制
 Batch graphics commands	批量提交图形命令
+Beer RR (Crisp Reflections)	Beer RR（清晰反射）
 Beer RR (Raw Reflections)	Beer RR（原始反射）
+Beer RR enabled: DLSS + Ray Reconstruction + RT Quality ({0}) + Raw Reflections	已启用 Beer RR：DLSS + 光线重建 + 光追质量（{0}）+ 原始反射
+Beer RR needs an NVIDIA RTX GPU (it runs on DLSS Ray Reconstruction)	Beer RR 需要 NVIDIA RTX 显卡（依赖 DLSS 光线重建）
 Beer RR on: DLSS + Ray Reconstruction (restart to apply)	已开启 Beer RR：DLSS + 光线重建（重启后生效）
 Beer RR on: DLSS + Ray Reconstruction + RT {0} (restart to apply)	已开启 Beer RR：DLSS + 光线重建 + 光追 {0}（重启后生效）
 Beer RR · 2× FG	Beer RR · 2× 帧生成
@@ -405,6 +427,7 @@ Benchmark report	性能测试报告
 Benchmark was disturbed by background load or window focus loss.	后台负载或窗口失去焦点干扰了基准测试。
 Best mix of sharpness and FPS.	兼顾清晰度与 FPS，平衡效果最佳。
 Beta	测试版
+Big Spender	挥金如土
 Bind Escape key	绑定 Esc 键
 Bind both directions to replace the shared movement axis while piloting.	同时绑定两个方向后，驾驶飞行器时将替代共用移动轴。
 Bindings	按键绑定
@@ -437,21 +460,25 @@ Bottom Left	左下
 Bottom Right	右下
 Bottom left	左下
 Bottom right	右下
+Bounty Hunter	赏金猎人
 Brake / reverse (in vehicle)	刹车 / 倒车（载具中）
 Brightens or darkens the finished picture.	提亮或压暗最终画面。
 Brighter highlights and richer colour on an HDR screen.	在 HDR 屏幕上呈现更亮的亮部和更丰富的色彩。
 Brightest highlights in HDR, in nits. Set it to your display's peak brightness. The game's default is 1000.	HDR 下最亮的高光，单位尼特。设成显示器的峰值亮度。游戏默认为 1000。
 Brightness and HDR	亮度与 HDR
 Brightness of dark areas; 0 is the game's default.	暗部亮度；0 为游戏默认值。
+Brightness of dark areas; 15 is the game's default.	暗部亮度；15 为游戏默认值。
 Brightness of the HUD, menus and overlays in HDR.	HDR 下游戏界面、菜单和覆盖层的亮度。
 Brightness of the HUD, menus and subtitles.	HDR 下游戏界面、菜单和覆盖层的亮度。
 Brightness of the HUD, the game's menus and the F9 and F10 overlays in HDR, in nits. The default is 150.	HDR 下 HUD、游戏菜单以及 F9/F10 浮层的亮度，单位尼特。默认为 150。
 Brightness of the HUD, the menus and these overlays.	HUD、游戏菜单以及这些覆盖层的亮度。
 Brightness sharpening	亮度锐化
+Bring in a high-value bail target alive.	活捉一名高价值保释目标。
 Bring your saves	导入已有存档
 Bring your story saves over. Your current VODKA saves are backed up first, never deleted.	可导入剧情存档。现有 VODKA 存档会先备份，不会删除。
 Brings back missing rain in free roam. Missions and cutscenes keep their own rain.	恢复自由模式中缺失的雨。任务和过场保留各自的天气。
 Bronze	青铜
+Bronze · {0}G	青铜 · {0}G
 Brown	棕色
 Browse	浏览
 Browse automatic snapshots	浏览自动快照
@@ -533,14 +560,19 @@ Caps texture streaming memory in MB (minimum 512, e.g. 4096 for 4 GB). Leave bla
 Caps textures and pools at a share of the GPU's memory.	限制纹理和资源池最多使用显卡显存的比例。
 Caps the VRAM allocation budget used by the compatibility layer.	限制兼容层可分配的显存。
 Caps the percentage of video memory the game can use.	限制游戏可使用的显存百分比。
+Capture and save a scenic shot with Photo Studio.	用摄影工作室拍摄并保存一张风景照。
 Capturing bug bundle...	正在抓取错误报告包…
 Car A	汽车 A
 Car handbrake while driving; Space stays Jump on foot and boats.	驾驶汽车时拉手刹；在步行和驾船时，空格仍用于跳跃。
 Card VRAM Budget	显存预算
+Carrying compiled pipelines into the new shader cache…	正在将已编译管线迁移到新的着色器缓存…
+Carrying compiled pipelines into the new shader cache… {0}%	正在将已编译管线迁移到新的着色器缓存… {0}%
+Cartographer	制图师
 Caution	注意
 Centered keeps the original placement.	居中保持原始位置。
 Certificate verification failed.	证书验证失败。
 Chalk	粉笔灰
+Challenge Accepted	接受挑战
 Change	更改
 Change game	更换游戏
 Change theme	更改主题
@@ -590,6 +622,7 @@ Check launch overrides and missing requirements in Help & Tools.	请在“帮助
 Check pending. Recheck when the installation is no longer in use.	等待检查。请在安装目录不再被占用时重新检查。
 Check setup	检查配置
 Check setup again after changing the runner or paths.	更改兼容层或路径后请重新检查配置。
+Check stopped	已停止检查
 Check that Windows manages the paging file and has free disk space.	请确认页面文件由 Windows 管理，且磁盘有可用空间。
 Check the Agility SDK in System → Runtimes.	请在“系统 → 运行库”中检查 Agility SDK。
 Check the IDs and separate them with commas	请检查 ID 并用逗号分隔
@@ -609,7 +642,10 @@ Check the storage drive for errors.	请检查存储驱动器是否有错误。
 Check updates	检查更新
 Check your PC for common problems.	检查电脑是否存在常见问题。
 Check your mod folders.	请检查模组文件夹。
+Checked In Everywhere	处处打卡
+Checked VISE release	已检查 VISE 发布版本
 Checking NVIDIA profile…	正在检查 NVIDIA 配置文件…
+Checking for updates…	正在检查更新…
 Checking runtimes…	正在检查运行库…
 Checking your PC…	正在检查电脑…
 Checking…	正在检查…
@@ -691,6 +727,7 @@ Classic opens the full settings menu.	经典模式会打开完整设置菜单。
 Classic shows feature chips and an expanded frametime graph.	经典样式显示功能标签和展开的帧时间图表。
 Clean ({0} VODKA shader files, no foreign shader packs).	检查通过，共有 {0} 个 VODKA 着色器文件，未发现其他着色器包。
 Clean Duplicate	清理重复项
+Clean Getaway	干净脱身
 Clean Session (No Mods)	纯净会话（不加载修改器）
 Clean Session ON · Mods bypassed	纯净会话开启 · 已绕过修改器
 Clean exit	正常退出
@@ -700,6 +737,8 @@ Cleaning old v0.5 shader cache	正在清理旧版 v0.5 着色器缓存
 Cleanup unavailable	清理不可用
 Clear	清空
 Clear Shader Cache	清除着色器缓存
+Clear all 42 shooting range drills.	完成全部 42 项靶场训练。
+Clear an enemy compound without tripping an alarm.	不触发警报清空一处敌人据点。
 Clear cache	清除缓存
 Clear override	清除自定义路径
 Clear search	清除搜索
@@ -721,9 +760,12 @@ Close Steam for me	替我关闭 Steam
 Close VODKA completely, start it again and press Recheck all.	完全关闭 VODKA，重新启动并点击“全部重新检查”。
 Close memory-intensive apps.	请关闭占用大量内存的应用。
 Close the game before starting VIrage.	启动 VIrage 前请先关闭游戏。
+Close the game first	请先关闭游戏
 Close the game if it is running. The change applies the next time it starts.	如果游戏正在运行，请先关闭。更改将在下次启动时生效。
 Close window	关闭窗口
 Closes the game and starts it again at once, to use the changes that wait for the next start. Progress not saved is lost.	关闭游戏并立即重新启动，以应用等待下次启动的更改。未保存的进度将丢失。
+Coastal Flyer	海岸飞行员
+Collect 250,000 in marked bills.	收集 250,000 记号钞票。
 Color Presets	配色预设
 Color Theme	配色主题
 Color intensity	色彩饱和度
@@ -749,6 +791,14 @@ Compiler threads	编译线程数
 Compiling missing shaders	正在编译缺失的着色器
 Compiling pipelines	正在编译管线
 Complete	已完成
+Complete 50 gameplay and mastery challenges.	完成 50 项玩法与精通挑战。
+Complete all 250 stunt challenges across the state.	完成全州全部 250 项特技挑战。
+Complete all 8 stranger storylines across Leonida.	完成莱昂尼达全部 8 条陌生人剧情线。
+Complete the Mount Kalaga story chapter.	完成卡拉加山剧情章节。
+Complete the Port Gellhorn story chapter.	完成盖尔霍恩港剧情章节。
+Complete the main story finale.	完成主线剧情终章。
+Complete the opening story sequence in Leonida.	完成莱昂尼达的开场剧情。
+Complete the penultimate heist setup.	完成倒数第二场劫案的准备工作。
 Component folder is outside the installation	组件文件夹不在安装目录内
 Configuration	配置
 Configurations	配置
@@ -808,6 +858,7 @@ Cool neutral dark	冷调中性深色
 Copied	已复制
 Copied per frame	每帧拷贝
 Copied runtime directory path.	已复制运行库目录路径。
+Copied {0} save files · {1} kept	已复制 {0} 个存档文件 · 保留 {1} 个
 Copy	复制
 Copy CSS Tokens	复制 CSS 颜色值
 Copy diagnostics	复制诊断信息
@@ -848,14 +899,19 @@ Could not restore settings.ini. Check your settings before playing.	无法恢复
 Could not restore the previous settings.	无法恢复之前的设置。
 Could not save a restore point, so nothing was changed.	无法保存还原点，因此未做任何更改。
 Could not save changes	无法保存更改
+Could not save changes: {0}	无法保存更改：{0}
+Could not save lmb.toml · {0}	无法保存 lmb.toml · {0}
 Could not save settings.ini. Check file access and try again.	无法保存 settings.ini。请检查文件权限后重试。
 Could not save the change to bindings.ini.	无法把更改保存到 bindings.ini。
 Could not save the profile.	无法保存方案。
+Could not save · close the game first	无法保存 · 请先关闭游戏
+Could not save · lmb.toml changed outside the launcher	无法保存 · lmb.toml 在启动器之外被修改
 Could not save — check options.ini permissions and logs/launcher.log	无法保存 — 请检查 options.ini 的权限和 logs/launcher.log
 Could not save — check settings.ini permissions and logs/launcher.log	无法保存 — 请检查 settings.ini 的权限和 logs/launcher.log
 Could not save — close the game first	无法保存 — 请先关闭游戏
 Could not save — settings changed outside the launcher. Reopen the launcher to refresh.	无法保存 — 设置已在启动器外被修改。请重新打开启动器以刷新。
 Could not start the game.  {0}  See logs/play.log.err for details.	无法启动游戏。  {0}  详情请查看 logs/play.log.err。
+Could not start update check	无法开始检查更新
 Could not update RTX40MFG-UI.ini	无法更新 RTX40MFG-UI.ini
 Couldn't change {0}, kept {1}	无法更改 {0}，已保持 {1}
 Couldn't export the preset	无法导出预设
@@ -863,6 +919,7 @@ Couldn't save screenshot: {0}	无法保存截图：{0}
 Couldn't save the bug bundle	无法保存错误报告包
 Cover / Car Fire (RB)	掩体 / 车内射击（RB）
 Cover / Car fire (RB)	掩护 / 车载射击 (RB)
+Crack all 5 regional bank vaults.	破解全部 5 处地区银行金库。
 Crash (0xC0000005 access violation): Try disabling Settings → Graphics → Frame generation → Unlock frame generation and check crashes.log via System → Logs → Open Logs Folder.	游戏崩溃（0xC0000005，访问冲突）。请尝试关闭“设置 → 图形 → 帧生成 → 帧生成解锁工具”，并通过“系统 → 日志 → 打开日志文件夹”查看 crashes.log。
 Crash (0xC0000005 access violation): Try disabling Settings → Graphics → Frame generation → Unlock frame generation, ensure Windows pagefile is System Managed, and check crashes.log via System → Logs → Open Logs Folder.	游戏崩溃（0xC0000005，访问冲突）。请尝试在“设置 → 图形 → 帧生成 → 帧生成解锁工具”中关闭内置 MFG-Unlocker，确认 Windows 页面文件已设为“由系统管理”，然后点击“系统 → 日志 → 打开日志文件夹”查看 crashes.log。
 Crash (0xC0000005 in AMD shader compiler): Update your AMD Radeon driver, try Series S, and share launcher.log if the crash repeats.	AMD 着色器编译器崩溃（0xC0000005）。请更新 AMD Radeon 驱动程序并尝试使用 Series S 配置。如果再次崩溃，请分享 launcher.log。
@@ -876,6 +933,8 @@ Creates a shortcut that launches straight into the game.	创建直接进入游�
 Creating report	正在创建报告
 Crisp	锐利
 Crisp studio gray	清爽的工作室灰
+Cross the channel on a personal watercraft.	驾驶私人水上摩托穿越水道。
+Crossroads	抉择之路
 Crouch	蹲下
 Crouch / Gear	蹲下 / 起落架
 Crouch / Gear (LS)	蹲下 / 起落架（LS）
@@ -885,6 +944,7 @@ Crouch on foot, horn in cars, landing gear in aircraft.	步行时蹲下，驾车
 Crouch on foot. Driving uses Shift/Ctrl to lean. In flight dedicated pitch keys take priority.	步行时蹲下。驾驶时改用 Shift/Ctrl 倾斜。飞行中专用俯仰键优先。
 Crowd density	行人密度
 Crowds and traffic {0}	行人和车流密度 {0}
+Cruise 10 miles alongside your partner on scooters.	与搭档一起骑踏板车巡航 10 英里。
 Ctrl and Shift only lean while driving.	驾驶时，Ctrl 和 Shift 仅用于调整身体倾斜角度。
 Current	当前
 Current NVIDIA shader heap is {0} MiB (< {1} MiB). Increase it to prevent 0x887A0005 Device Removed crashes.	当前 NVIDIA 着色器堆为 {0} MiB（< {1} MiB）。请提升它以避免 0x887A0005 设备移除崩溃。
@@ -895,6 +955,7 @@ Custom	自定义
 Custom  {0}|	自定义  {0}|
 Custom MFG DLL	自定义 MFG DLL
 Custom MFG-Unlocker DLL	自定义 MFG-Unlocker DLL
+Custom Ride	个性座驾
 Custom and small (up to {0} GB). Shader preparation and the game can crash with 0xC0000005 / 0xC0000409 when it runs out.	手动设置的上限较低（{0} GB）。用尽时，着色器准备或游戏可能出现 0xC0000005 / 0xC0000409 崩溃。
 Custom and small (up to {0} GB; commit limit ~{1} GB). The game and shader compiler can crash with os error 1455 / 0xC0000409 when commit runs out.	手动设置的页面文件偏小（上限 {0} GB，内存提交上限约 {1} GB）。达到提交上限时，游戏或着色器编译器可能崩溃并报错 os error 1455 或 0xC0000409。
 Custom folder	自定义文件夹
@@ -902,6 +963,7 @@ Custom larp.exe · BYPASS ON	自定义 larp.exe · 绕过开启
 Custom mix	自定义
 Custom, up to {0} GB.	手动设置，上限为 {0} GB。
 Customize Settings	自定义设置
+Customize a full loadout with optics and grips.	用瞄具和握把自定义一整套武器配置。
 Customize individual colors.	单独调整每种颜色。
 Cuts the delay between pressing a button and seeing it happen.	减少按下按键到画面响应之间的延迟。
 Cycle camera distance or open map in aircraft.	循环镜头距离，或在飞机中打开地图。
@@ -974,6 +1036,7 @@ DLSS Ray Reconstruction transformer model preset (D, E, F or the NVIDIA default)
 DLSS and performance	DLSS 与性能
 DLSS answers.	DLSS 运行中。
 DLSS frame generation and NVIDIA Reflex.	DLSS 帧生成和 NVIDIA Reflex。
+DLSS frame generation requires Reflex	DLSS 帧生成需要 Reflex
 DLSS generates {0} to each frame ({1}x).	DLSS 正在为每帧生成 {0} 帧（{1}x）。
 DLSS model preset	DLSS 模型预设
 DLSS needs an RTX card. FSR works on most GPUs.	DLSS 需要 RTX 显卡。大多数显卡都能使用 FSR。
@@ -997,6 +1060,7 @@ DXR tier {0} on {1}.	{1} 上的 DXR 层级 {0}。
 DXR turned on for this app. It applies the next time the game starts.	已为此应用开启 DXR。下次启动游戏时生效。
 Damage models	损毁模型
 Damage models of vehicles and objects.	载具和物体的损毁模型。
+Daredevil Circuit	亡命特技巡回
 Dark edges	暗角边缘
 Dark screen edges	屏幕边缘暗化
 Dark volcanic charcoal & orange	深炭色配橙色
@@ -1013,11 +1077,13 @@ Data Directory	数据目录
 Data directory: {0}	数据目录：{0}
 Data folder changed. Your saves remain in "{0}". Open Saves to import them here.	已更改数据文件夹。原有存档仍在“{0}”。请打开“存档”将其导入此处。
 Date	日期
+Deadeye Discipline	神枪手训练
 Decal quality	贴花品质
 Decals	贴花
 Declined	已跳过
 Decoration texture resolution	装饰纹理分辨率
 Decoration texture shift	装饰纹理降级
+Deep Water	深水探索
 Deep matte black	深哑光黑
 Deep navy & neon aqua	深海蓝与霓虹青
 Deep surface quality	深层地表品质
@@ -1085,6 +1151,7 @@ Direct3D reported an invalid SDK configuration.	Direct3D 报告 SDK 配置无效
 DirectStorage Cache Cap	DirectStorage 缓存上限
 DirectStorage cache size	DirectStorage 缓存上限
 DirectX background work	DirectX 后台工作
+Dirty Money	黑钱
 Disable External ViceHook.dll	禁用外部 ViceHook.dll
 Disable Tree Tessellation	禁用树木曲面细分
 Disable tearing	禁止画面撕裂
@@ -1098,6 +1165,7 @@ Disabled in Windows settings. The current state could not be checked.	已在 Win
 Disabled vise-mnk.asi	已禁用 vise-mnk.asi
 Disabled {0}	已禁用 {0}
 Disables frame generation.	禁用帧生成。
+Discover and complete all 18 meditation spots.	发现并完成全部 18 处冥想点。
 Disk space for decompressed game data, which speeds up loading.	限制 DirectStorage 磁盘缓存可保留的已解码数据量。
 Disk space for recently loaded game data.	用于缓存最近加载的游戏数据的磁盘空间。
 Dismiss	关闭
@@ -1143,6 +1211,7 @@ Draw distance {0}	绘制距离 {0}
 Drawn	仅已绘制
 Draws at a lower resolution and upscales the picture.	以较低分辨率渲染，再放大画面。
 Draws fewer pixels, then rebuilds a sharp full-size image.	以较少像素渲染，再重建出清晰的全尺寸画面。
+Drive 100 unique vehicle models across Leonida.	在莱昂尼达驾驶过 100 种不同型号的载具。
 Driver	驱动程序
 Driver seat with keyboard driving enabled. Defaults to the Move Back binding.	启用键盘驾驶时的驾驶座操作。默认与“后退”绑定相同。
 Driver seat with keyboard driving enabled. Defaults to the Move Forward binding.	启用键盘驾驶时的驾驶座操作。默认与“前进”绑定相同。
@@ -1220,6 +1289,7 @@ Enable PC mouse & keyboard input (controllers still work; LARP_CONTROLS=pad lock
 Enable VISE	启用 VISE
 Enable Windows Developer Mode for Frame Generation and to avoid D3D12 background-caching CPU overhead.	启用 Windows 开发人员模式以支持帧生成，并避免 D3D12 后台缓存 CPU 开销。
 Enable XMP/EXPO in BIOS	在 BIOS 中启用 XMP/EXPO
+Enable hardware-accelerated GPU scheduling (HAGS) or turn off frame generation	请开启硬件加速 GPU 计划（HAGS）或关闭帧生成
 Enable if you own this edition.	如果你拥有此版本，请开启。
 Enable if you own this pack.	如果你拥有此内容包，请开启。
 Enabled	已启用
@@ -1251,15 +1321,19 @@ Enter / Exit vehicle	进入 / 离开载具
 Enter / Hijack (Y)	进入 / 劫车 (Y)
 Enter 1 to 1000 fps	请输入 1 到 1000 之间的帧率
 Enter a valid number for {0}.	请输入有效的{0}数值。
+Enter a valid value for {0}	请输入有效的 {0} 值
 Enter, hijack, or exit vehicles.	进入、劫持或离开载具。
 Enter/Space Toggle  ·  Arrows Navigate  ·  Esc Home	Enter/空格 切换 · 方向键 导航 · Esc 主页
 Enter/Space Toggle  ·  Left/Right Adjust  ·  Up/Down Scroll  ·  Esc Home	Enter/空格 切换 · 左/右 调整 · 上/下 滚动 · Esc 主页
 Environment	环境固定
 Error	错误
+Escape the state-wide crackdown.	逃离全州大搜捕。
 Essential	精简
 Estimating…	正在估算…
+Evade search helicopters from the wilderness.	从荒野中甩掉搜索直升机。
 Every achievement is unlocked — King of Leonida!	全部成就已解锁 — 里奥尼达之王！
 Executables (*.exe)	可执行文件 (*.exe)
+Execute a seamless dual-character takedown.	完成一次行云流水的双人默契制伏。
 Exit	退出
 Exit Game	退出游戏
 Exit code {0}	退出码 {0}
@@ -1290,6 +1364,7 @@ Experimental. Warps the 3D view to your aim. RTX, nvngx_latewarp.dll and an upsc
 Experimental: base horizontal first-person view at 16:9.	实验功能：16:9 下的基础水平第一人称视野。
 Experimental: relights upscaled frames with NVIDIA DLSS 5.	实验功能：使用 NVIDIA DLSS 5 为超分后的帧重新打光。
 Experimental: warps the view with late input before display.	实验功能：在显示前用最新输入扭曲画面。
+Explore the reefs and wrecks off the Leonida Keys.	探索莱昂尼达群岛外的礁石与沉船。
 Export Preset	导出预设
 Export failed: {0}	导出失败：{0}
 Export now	立即导出
@@ -1390,9 +1465,12 @@ Fine noise in the HDR picture against banding in smooth gradients (the sky, fog,
 Fine surface detail and micro-contrast added by DLSS 5. Lower values reduce sharpening without lowering resolution.	由 DLSS 5 添加的细微表面细节与微对比度。调低可减少锐化，而不会降低分辨率。
 Fine-tune individual background, surface, text, and accent colors for both launcher and overlays.	分别调整启动器和游戏叠加层的背景、面板、文字及强调色。
 Fine-tunes how ray-traced lighting is cleaned up each frame.	微调每帧光线追踪光照的降噪方式。
+Finish a timed point-to-point run with zero collisions.	零碰撞完成一次计时点到点驾驶。
+Finish first in 20 sanctioned street and off-road races.	在 20 场正规街头与越野比赛中夺得第一。
 Finish setup	完成设置
 Finish setup on the Play page first	请先在「开始游戏」页面完成设置
 Finish setup to play	完成设置后即可开始游戏
+Finish the Grassrivers story arc.	完成草河地区剧情线。
 Finishing	收尾中
 Finishing operation…	正在完成操作…
 Finishing…	即将完成…
@@ -1401,6 +1479,7 @@ Fire / Attack	开火 / 攻击
 Fire or accelerate. Hold O (+ 9/0) for partial trigger pressure.	射击或加速。按住 O，配合 9/0 调节扳机按压深度。
 Fire or increase throttle. Hold O for 50% in detected trigger minigames. Elsewhere (including single-axis throttle or missed prompts), also hold RightStickMouse (default Alt). With O held, use top-row 9/0 for less/more pressure. Release digits to maintain pressure, O to reset. Bound keys keep their actions.	开火或加大油门。检测到扳机小游戏时，按住 O 将扳机按下 50%。其他情况（包括单轴油门或未识别的按键提示）还需按住 RightStickMouse（默认 Alt）。继续按住 O，用键盘上排的 9/0 分别减小或增大力度。松开数字键保持当前力度，松开 O 归零。已有按键绑定优先。
 Fires while piloting independently of the yaw keys.	驾驶飞行器时独立于偏航按键开火。
+First Score	首单大买卖
 First person	第一人称
 First run downloads VIrage (~6.4 MB) from GitHub.	首次运行时将从 GitHub 下载 VIrage（约 6.4 MB）。
 First-Person Shortcut	第一人称快捷键
@@ -1450,6 +1529,7 @@ For land vehicles with keyboard vehicle controls.	用于开启键盘载具控制
 For troubleshooting and testing. The defaults are best for most players.	用于排查问题和测试。建议大多数玩家保留默认设置。
 Force off	强制关闭
 Force on	强制开启
+Forced MFG needs a compatible unlocker DLL in bin/mfg and Frame Warp off. Use 2x	强制多帧生成需要在 bin/mfg 中放置兼容的解锁器 DLL 并关闭帧扭曲。请使用 2x
 Forced x86-64-v3 CPU binary	已强制使用 x86-64-v3 CPU 二进制
 Foreign Proxy	外部代理
 Forest green	森林绿
@@ -1468,7 +1548,9 @@ Frame Generation requires Windows Hardware-accelerated GPU scheduling (HAGS) to 
 Frame Pacing	帧节奏
 Frame Rate Limit	帧率上限
 Frame Warp	帧扭曲
+Frame Warp (Exp.)	帧扭曲（实验）
 Frame Warp reach	帧变换最大旋转角度
+Frame Warp requires an NVIDIA RTX GPU. Set latency mode to Off on this GPU	帧扭曲需要 NVIDIA RTX 显卡。在此显卡上请将延迟模式设为关闭
 Frame Warp with Frame Gen	帧生成时启用帧变换
 Frame Warp with Frame Generation requires DLSS Frame Generation.	如需同时使用帧变换和帧生成，请选择 DLSS 帧生成。
 Frame cap while the game window is in the background.	游戏窗口位于后台时的帧率上限。
@@ -1476,12 +1558,14 @@ Frame gen	帧生成
 Frame generation	帧生成
 Frame generation and screen sync need compatible settings.	帧生成和屏幕同步需要兼容的设置。
 Frame generation backend	帧生成后端
+Frame generation backend is off. Select a backend or turn off the multiplier	帧生成后端已关闭。请选择后端或关闭帧生成倍率
 Frame generation does not support this game build.	此游戏版本不支持帧生成。
 Frame generation is always off: VIrage measures rendered frames only.	帧生成始终关闭：VIrage 只测量渲染出的帧。
 Frame generation is not running.	帧生成当前未运行。
 Frame generation multiplier	帧生成倍率
 Frame generation off{0}	帧生成已关闭{0}
 Frame generation pacing	帧生成节奏
+Frame generation requires an active upscaler (use DLSS + DLAA, FSR, or XeSS for native resolution)	帧生成需要启用超分辨率（原生分辨率请使用 DLSS + DLAA、FSR 或 XeSS）
 Frame generation type	帧生成技术
 Frame generation unlocker	帧生成解锁工具
 Frame generation unlocker DLL	自定义 MFG-Unlocker DLL
@@ -1500,9 +1584,13 @@ Free up 20+ GB on your Windows drive (or add a pagefile on another SSD) and clos
 Free-roam rain fix	自由模式降雨修复
 Freed {0} from old v0.5 shader cache	已释放 {0} 旧版 v0.5 着色器缓存
 Frees graphics resources once they are no longer needed.	当图形资源不再需要时立即释放。
+Fresh Fit	焕新穿搭
+Fresh Out of Parole	假释归来
 Frontier language	Frontier 语言
 Frontier updates	Frontier 更新
 Full	完整
+Full Deck	集齐卡牌
+Full Throttle	全速前进
 Full draw distance, crowds, and sharp upscaling.	拉满绘制距离和人群密度，超分辨率画面清晰。
 Full keeps the highest texture detail.	完整保留最高纹理细节。
 Full prepares shaders for smoother gameplay. Essential starts faster.	完整模式会预先准备着色器，游戏更流畅；精简模式启动更快。
@@ -1511,6 +1599,7 @@ Full prevents stutter best. Balanced is quicker. Fast skips ahead with more stut
 Full screen	全屏
 Fullscreen	全屏
 Fully takes effect the next time the game starts.	完全生效需等下次启动游戏。
+Fully upgrade a personal vehicle at a mod shop.	在改装店将一辆私人载具完全升级。
 Fur	毛发
 Fur display quality	毛发显示品质
 GDK Runtime	GDK 运行时
@@ -1533,6 +1622,7 @@ Game Folder	游戏文件夹
 Game Language	游戏语言
 Game and folders	游戏与文件夹
 Game changes the color with what happens on screen.	游戏根据画面内容改变颜色。
+Game closed · Settings reloaded	游戏已关闭 · 设置已重新加载
 Game controls	游戏操作
 Game data decoder	游戏数据解码器
 Game default	游戏默认
@@ -1542,9 +1632,12 @@ Game files	游戏文件
 Game files present	游戏文件完整
 Game folder	游戏文件夹
 Game folder is missing {0}	游戏文件夹缺少 {0}
+Game folder saved	游戏文件夹已保存
 Game is running — edit settings in F10 (changes reload automatically when you exit)	游戏正在运行 — 请在 F10 中修改设置（退出后自动重新加载）
 Game language	游戏语言
 Game running	游戏运行中
+Game started before unsaved edits could be written · edit in F10	游戏已启动，未保存的修改未能写入 · 请在 F10 中编辑
+Game started · unsaved launcher edits couldn't be written (use F10)	游戏已启动 · 启动器未保存的修改无法写入（请用 F10）
 Game stopped	游戏已停止
 Game window open	游戏窗口已打开
 Gamepad	手柄
@@ -1562,7 +1655,10 @@ Global illumination quality	全局光照品质
 Global saturation (1 neutral).	全局饱和度（1 为中性）。
 Go to Home	返回主页
 Gold	黄金
+Gold · {0}G	黄金 · {0}G
+Good Samaritan	好心路人
 Grant 2 MB Large Pages (Admin)	授予 2 MB 大页权限（管理员）
+Granted — reboot once, then launch as Administrator (or use a standard user account).	已授权 — 重启一次，然后以管理员身份启动（或使用标准用户账户）。
 Granted — sign out or reboot once, then launch as Administrator (or use a standard Windows user account for automatic 2 MB pages without UAC).	已授权 — 注销或重启一次，然后以管理员身份启动（或使用标准 Windows 用户账户，无需 UAC 即可自动使用 2 MB 大页）。
 Graphics	图形
 Graphics Memory Budget	显存预算
@@ -1678,6 +1774,8 @@ Headlights	车灯
 Headlights (in vehicle)	车灯（载具中）
 Health	运行状况
 Health checks run when the launcher opens	启动器打开时运行健康检查
+Health checks stopped	健康检查已停止
+Heat Wave	热浪来袭
 Heat haze	热浪
 Heatwave	热浪
 Heatwave distortion	热浪扭曲
@@ -1696,6 +1794,7 @@ Hide the progress bar while shaders and pipelines are prepared.	在准备着色�
 Hides the mouse pointer when using a controller.	使用手柄时隐藏鼠标指针。
 Hides the on-screen shader loading bar.	隐藏屏幕上的着色器加载进度条。
 High	高
+High Roller	豪赌客
 High console-style detail aimed at 60 FPS with {0}: ultra BVH and vehicle textures, high global illumination, reflections, water and lighting, tuned shadows and volumetrics, and 150% draw distance. Made for GPUs with 12 GB of VRAM or more.	使用 {0} 以 60 FPS 为目标的主机风格高画质：BVH 和车辆纹理为极高，全局光照、反射、水面和光照为高，阴影和体积效果经过调整，绘制距离 150%。适用于 12 GB 或以上显存的 GPU。
 High dynamic range	高动态范围 (HDR)
 High-End PC	高端 PC
@@ -1726,6 +1825,7 @@ Hold O for half RT. Add Alt (RightStickMouse) outside paired prompts or in vehic
 Hold Shift to run/sprint on Classic scheme; Enter confirms menus.	在经典方案中按住 Shift 奔跑或冲刺；在菜单中按 Enter 确认。
 Hold Tab for Weapon Wheel (mouse selects; scroll cycles items).	按住 Tab 打开武器轮盘，用鼠标选择或用滚轮切换物品。
 Hold U for half LT. Add Alt (RightStickMouse) outside paired prompts or in vehicles. Top-row 7/8 lower/raise. Release U to reset. Free keys only.	按住 U 为半程 LT。在配对提示之外或载具中可再加 Alt（RightStickMouse）。顶排 7/8 降低/升高。松开 U 即还原。仅限空闲按键。
+Hold a clean continuous drift at high speed.	在高速下保持一次干净连贯的漂移。
 Hold and move the mouse: the left stick follows the mouse and stays where you leave it (slide / drag / turn puzzles). Released: centered. The camera pauses meanwhile. Unbound by default (Classic PC profile: Mouse4).	按住并移动鼠标：左摇杆跟随鼠标并停在松开位置（滑动/拖动/旋转类解谜）。松开后回到中心。期间镜头暂停。默认不绑定（经典 PC 配置：鼠标 4）。
 Hold and move the mouse: the right stick follows the mouse and stays where you leave it (dials, lock picks, rotate puzzles). Released: centered. The camera pauses meanwhile. Unbound by default (Classic PC profile: Mouse5).	按住并移动鼠标：右摇杆跟随鼠标并停在松开位置（拨盘、开锁、旋转类解谜）。松开后回到中心。期间镜头暂停。默认不绑定（经典 PC 配置：鼠标 5）。
 Hold for Mouse Right-Stick	按住以启用鼠标模拟右摇杆
@@ -1805,6 +1905,7 @@ Import Progress	导入进度
 Import ZIP…	导入 ZIP…
 Import cancelled.	已取消导入。
 Import file…	导入文件…
+Import finished	导入完成
 Import from another install	从其他安装目录导入
 Import from folder…	从文件夹导入…
 Import later from Saves	稍后在“存档”中导入
@@ -1819,6 +1920,7 @@ Import saves?	导入存档？
 Import settings	导入设置
 Import your previous settings? The original file stays unchanged.	是否导入之前的设置？原文件将保持不变。
 Import, back up and restore saves	导入、备份和恢复存档
+Imported	已导入
 Imported preset	已导入预设
 Imported {0} save files.	已导入 {0} 个存档文件。
 Imported {0}.	已导入 {0}。
@@ -1838,6 +1940,7 @@ In-game trainer plugin	游戏内修改器插件
 In-place copies	原地复制
 Inactive	未生效
 Inactive: Mouse & Keyboard disabled (LARP_MNK=0, Enabled=0, or invalid bindings.ini).	未启用：键鼠已禁用（LARP_MNK=0、Enabled=0 或 bindings.ini 格式错误）。
+Inactive: needs RTX + DLSS + Ray Reconstruction	未启用：需要 RTX + DLSS + 光线重建
 Include latest save	包含最新存档
 Include your CPU model in the report.	请在报告中注明 CPU 型号。
 Includes hair in tiled shadow rendering.	将头发纳入分块阴影渲染。
@@ -1849,6 +1952,7 @@ Info	信息
 Inherit	继承
 Initializing…	正在初始化…
 Ink	墨色
+Inner Calm	内心平静
 Input age	输入延迟
 Input delay	输入延迟
 Input mixing	输入混合
@@ -1865,22 +1969,33 @@ Install VISE from the top card to activate your .luau scripts, .asi plugins, and
 Install VODKA v{0}?	要安装 VODKA v{0} 吗？
 Install XeSS	安装 XeSS
 Install and restart	安装并重启
+Install libxess_fg.dll in bin/xess or turn off frame generation	请在 bin/xess 中安装 libxess_fg.dll 或关闭帧生成
 Install recommended	安装推荐组件
 Install runtimes automatically	自动安装运行库
 Install shader compiler…	安装着色器编译器…
 Install the <strong>{0}</strong> runtime to use this setting.	安装 <strong>{0}</strong> 运行库后方可使用此设置。
+Install the DLSS-G DLL (nvngx_dlssg.dll) or turn off frame generation	请安装 DLSS-G DLL（nvngx_dlssg.dll）或关闭帧生成
+Install the FP16 model in bin/dlssnr/fp16	请在 bin/dlssnr/fp16 中安装 FP16 模型
+Install the FP8 model in bin/dlssnr/fp8 or select an installed build	请在 bin/dlssnr/fp8 中安装 FP8 模型或选择已安装的版本
+Install the Streamline DLLs in bin/streamline or turn off frame generation	请在 bin/streamline 中安装 Streamline DLL 或关闭帧生成
 Install the latest graphics driver and restart Windows.	安装最新的显卡驱动程序并重启 Windows。
 Install the latest graphics driver.	安装最新的显卡驱动程序。
+Install the model in bin/dlssnr/fp8 or bin/dlssnr/fp16	请将模型安装到 bin/dlssnr/fp8 或 bin/dlssnr/fp16
 Install the supported game build	安装受支持的游戏版本
 Install {0}	安装 {0}
 Install {0} to use this option.	安装 {0} 后即可使用此选项。
 Installed	已安装
+Installed VISE v{0} from archive	已从压缩包安装 VISE v{0}
 Installed and verified DLSS Frame Gen + MFG-Unlocker runtimes.	已安装并校验 DLSS 帧生成和 MFG-Unlocker 运行库。
 Installed but turned off	已安装但未启用
 Installed mods require VISE	已安装的模组需要 VISE
 Installed scripts or plugins need VISE — click Install VISE below.	已安装的脚本或插件需要 VISE — 请点击下方“安装 VISE”。
 Installed v{0}	已安装 v{0}
+Installed {0} -> {1}	已安装 {0} -> {1}
+Installed {0} -> {1} · Click Install VISE above	已安装 {0} -> {1} · 请点击上方“安装 VISE”
+Installed {0} mod items	已安装 {0} 个模组项目
 Installed {0} · Channel: {1}	已安装 {0} · 通道：{1}
+Installed {0} · {1}	已安装 {0} · {1}
 Installed: {0}	已安装：{0}
 Installing VODKA v{0}…	正在安装 VODKA v{0}…
 Installing runtimes…	正在安装运行库…
@@ -1901,11 +2016,13 @@ Interact / D-Pad Right	交互 / 方向键右
 Interface size	界面缩放
 Interface text size	界面文字大小
 Interrupted	已中断
+Into the Hills	深入山区
 Intro	开场动画
 Invalid NVIDIA signature on nvngx_dlssnr.dll	nvngx_dlssnr.dll 的 NVIDIA 签名无效
 Invalid openNR DLL. Reinstall via Get Runtimes	openNR DLL 无效，请通过「获取运行库」重新安装
 Invalid path	无效路径
 Invalid title ID	无效的标题 ID
+Invalid title ID: {0}	无效的标题 ID：{0}
 Invalid value {0} for {1}. Expected {2}.	{1} 的值 {0} 无效。允许的值为 {2}。
 Invalid value {0} for {1}. Use a JSON object.	{1} 的值 {0} 无效。请使用 JSON 对象。
 Invalid value {0} for {1}. Use a JSON string.	{1} 的值 {0} 无效。请使用 JSON 字符串。
@@ -1922,6 +2039,7 @@ Invert wheel scroll	反转滚轮方向
 It hides itself after a few seconds.	几秒后会自动隐藏。
 It only works with DLSS as the upscaler.	它只支持以 DLSS 作为超分辨率。
 Its most is {0}x.	最高支持 {0}x。
+Jack of All Trades	多面手
 Join Fluxer	加入 Fluxer
 Join the VODKA server on Fluxer	加入 Fluxer 上的 VODKA 服务器
 Jump / Climb	跳跃 / 攀爬
@@ -1935,6 +2053,7 @@ Keep cursor in window	将光标限制在窗口内
 Keep mine	保留我的
 Keep only one key for this action.	此操作只能保留一个按键。
 Keep open	保持打开
+Keep playing or 	继续游玩或
 Keep playing or Restart later	继续游玩或稍后重启
 Keep selected core	保留所选核心
 Keeps Frame Warp on when frame generation is on.	开启帧生成时保持帧变换启用。
@@ -1979,6 +2098,9 @@ Keyboard fallback for Left Trigger (RMB always aims/brakes).	左扳机的键盘�
 Keyboard fallback for Right Trigger (LMB always fires/accelerates).	右扳机的键盘备用键（鼠标左键始终射击/加速）。
 Keyboard vehicle controls	按座位区分的键盘驾驶与飞行操作
 Keys	键帽
+Keys Arrival	钥匙抵达
+King of Leonida	莱昂尼达之王
+King of Leonida unlocked	已解锁「莱昂尼达之王」
 L3 + R3	L3 + R3
 LARP MORE BETTER · SETUP	LARP MORE BETTER · 初始设置
 LARP SETTINGS	LARP 设置
@@ -1994,6 +2116,7 @@ LS Left	左摇杆左
 LS Right	左摇杆右
 LS Up	左摇杆上
 Labs	实验
+Land a helicopter on a downtown skyscraper pad.	将直升机降落在市中心摩天楼停机坪。
 Land-vehicle handbrake when KeyboardDriving=1 (boats keep Space=X to jump).	KeyboardDriving=1 时陆地载具手刹（船只仍保留 Space=X 跳跃）。
 Landing gear	飞行器起落架
 Language	语言
@@ -2011,6 +2134,7 @@ Latency	延迟
 Latency mode	延迟模式
 Later	稍后
 Latest series	最近一组
+Launch canceled	已取消启动
 Launch options	启动选项
 Launch overrides	启动覆盖项
 Launch problem {0}	启动问题 {0}
@@ -2100,12 +2224,15 @@ Loads a whole template; any edit makes it Custom.	加载整套模板；任意修
 Loads bin\scripts, bin\plugins, and bin\mods\stream · F4 for trainer	加载 bin\scripts、bin\plugins 和 bin\mods\stream · F4 打开修改器
 Loads faster but new areas may stutter the first time.	加载更快，但首次进入新区域时可能会卡顿。
 Loads the bundled VI-Ultrawide mod by outcome: renders at your monitor's own resolution (21:9, 32:9) with the HUD and menus fitted to it. Options in ultrawide\uw-options.ini.	加载 outcome 提供的 VI-Ultrawide 模组，以显示器自身的分辨率渲染（如 21:9、32:9），并适配游戏界面和菜单。配置见 ultrawide\uw-options.ini。
+Local Achievements	本地成就
+Local Legends	当地传奇
 Local Shadow Quality	局部阴影质量
 Local contrast and tone mapping strength applied by DLSS 5 (default 0%). Updates live without recreating the model.	由 DLSS 5 应用的局部对比度与色调映射强度（默认 0%）。可实时更新，无需重建模型。
 Local light shadows	局部光源阴影
 Local shadow quality	局部阴影品质
 Locate DLL / ZIP...	定位 DLL / ZIP...
 Locate core	查找核心
+Lock in your plan for the final job.	敲定最终行动的方案。
 Locked	未解锁
 Locked ({0})	未解锁（{0}）
 Locked by benchmark	被基准测试锁定
@@ -2113,6 +2240,7 @@ Locked by launch flag	被启动参数锁定
 Locks presents to your display refresh (sync interval 1) to eliminate screen tearing, including with DLSS Frame Generation when supported by your driver.	将画面呈现锁定至显示器刷新率以消除画面撕裂（驱动支持时也兼容 DLSS 帧生成）。
 Locks settings at launch. Choose Inherit to use in-game choices.	启动时锁定设置。选择“继承”可沿用游戏内设置。
 Log filter	日志筛选器
+Log in at all 100 social check-in landmarks.	在全部 100 个社交打卡地标签到。
 Logs	日志
 Logs extra crash info for bug reports. Slightly lowers FPS.	记录更多崩溃信息，便于报告问题。FPS 会略有下降。
 Long shadows	长阴影
@@ -2128,9 +2256,11 @@ Look behind on foot and in vehicles (C or Middle Click).	步行或驾驶载具�
 Looking for LarpCity saves…	正在查找 LarpCity 存档…
 Looking for saves…	正在查找存档…
 Looks for an installed DLSS compatibility add-on. Set a custom folder in options.ini.	查找已安装的 DLSS 兼容附加组件。可在 options.ini 中设置自定义文件夹。
+Lose a maximum-level police pursuit.	摆脱最高通缉等级的警方追捕。
 Low	低
 Low RAM	低内存
 Low Spec 8 GB	低配 8 GB
+Low Tide, High Stakes	低潮豪赌
 Low available RAM	可用内存不足
 Low commit limit ({0} GB)	提交限制过低（{0} GB）
 Low-End PC	低配电脑
@@ -2173,6 +2303,7 @@ MFG-Unlocker v1.7.3 verified — unlocks native DLSS Frame Gen (2×–4×) on RT
 MMB	鼠标中键
 MOD SAFETY	模组安全
 MVFG generates {0} to each frame ({1}x).	MVFG 正在为每帧生成 {0} 帧（{1}x）。
+MYTHIC	神话
 Magenta	品红色
 Makes the game react faster to your input. Boost also keeps the GPU clock high, which uses more power.	让游戏更快响应操作。增强模式还会保持显卡高频，功耗更高。
 Makes the upscaled picture look crisper.	让超分后的画面看起来更清晰。
@@ -2216,6 +2347,7 @@ Memory the game streams textures and geometry into, in place of the console’s:
 Menu	菜单
 Menu background transparency	菜单背景透明度
 Menu style	菜单样式
+Merged external lmb.toml changes	已合并外部 lmb.toml 修改
 Mesh counts	网格计数
 Microsoft shader compiler	Microsoft 着色器编译器
 Microsoft’s Direct3D 12 runtime.	Microsoft 的 Direct3D 12 运行库。
@@ -2275,6 +2407,7 @@ Motion blur limit	动态模糊上限
 Motion blur scale	动态模糊强度
 Motion blur strength	动态模糊强度
 Motion preference saved	动态效果偏好已保存
+Motorhead	车迷
 Mounted cache entry	挂载的缓存条目
 Mouse	鼠标
 Mouse & Keyboard	鼠标与键盘
@@ -2313,6 +2446,7 @@ Move left	向左移动
 Move left / Steer left	左移 / 左转
 Move right	向右移动
 Move right / Steer right	右移 / 右转
+Moved shader cache ({0}) beside launcher	已将着色器缓存（{0}）移到启动器旁
 Movement and sprint	移动与冲刺
 Moves the radar to the edges of an ultrawide screen.	在超宽屏上将雷达移到屏幕边缘。
 Movies = Off breaks in-game TVs	电影设为关闭会破坏游戏内电视画面
@@ -2379,6 +2513,7 @@ Native x64 mod DLL loaded by LMB	由 LMB 加载的原生 x64 模组 DLL
 Natural	自然
 Natural keeps the game's exposure and colours. Standard and cinematic add stronger contrast and shadow darkening.	自然风格保留游戏的曝光与色彩。标准和电影风格会增强对比度并加深阴影。
 Natural preserves original exposure and colours. Standard and Cinematic add stronger contrast.	自然风格保留原始曝光和色彩；标准和电影风格会增强对比度。
+Navigate the wetlands at speed in an airboat.	驾驶气垫船高速穿行湿地。
 Navy	海军蓝
 Need help?	需要帮助？
 Needs 12 GB VRAM	需要 12 GB 显存（VRAM）
@@ -2395,6 +2530,7 @@ Needs upscaler	需要超分
 Negative values (-0.5 to -1.0) sharpen textures. Too low causes shimmer.	负值（-0.5 到 -1.0）可使纹理更清晰。数值过低会导致闪烁。
 Negative values sharpen distant textures. Too low causes shimmering.	负值（-0.5 到 -1.0）可使纹理更清晰。数值过低会导致闪烁。
 Negative values sharpen textures and positive values soften them.	负值让纹理更锐利，正值让纹理更柔和。
+Neon Fallout	霓虹余波
 Network request failed.	网络请求失败。
 Neural Rendering	神经渲染
 Neural Rendering (DLSS 5)	神经渲染（DLSS 5）
@@ -2427,6 +2563,7 @@ Next launch	下次启动时生效
 Next start	下次启动
 Next tab	下一页
 Niche Options	进阶选项
+Night Owl	夜猫子
 Nintendo button glyphs are unavailable in this version.	此版本不支持 Nintendo 按键图标。
 No	否
 No .dxil files were found in bin/shader-replace. Switch to Auto to use translated shaders cleanly.	在 bin/shader-replace 中未找到 .dxil 文件。切换到“自动”以正常使用翻译着色器。
@@ -2456,7 +2593,9 @@ No current slots will be replaced.	不会覆盖现有存档位。
 No drive has enough free space for VODKA to add a pagefile safely (about 30 GB). Free up space and press Recheck all, or set it by hand:	没有驱动器有足够的可用空间（约 30 GB）让 VODKA 安全地添加页面文件。请释放空间后点击“全部重新检查”，或手动设置：
 No executable selected	未选择可执行文件
 No external achievement DLL active · LMB ready.	没有外部成就 DLL 活动 · LMB 已就绪。
+No external achievement sources found	未找到外部成就来源
 No game found automatically. Browse to the folder that holds the game.	未自动找到游戏。请浏览到游戏所在的文件夹。
+No game found in that folder. Select the folder that holds the game.	该文件夹中未找到游戏。请选择包含游戏的文件夹。
 No hooks for this build: the title's settings are not changed.	当前版本无挂钩：不会更改游戏设置。
 No lines match.	没有匹配的行。
 No logs yet. Start the game or prepare shaders.	暂无日志。请启动游戏或准备着色器。
@@ -2483,6 +2622,7 @@ No saved snapshots yet	暂无已保存的快照
 No saves found in that folder (looked for data\7952987A\saves).	未在该文件夹中找到存档（已查找 data\7952987A\saves）。
 No saves found in that folder. Choose another install or a backup folder.	此文件夹中没有存档。请选择其他安装目录或备份文件夹。
 No saves found under data in this folder	此文件夹的 data 下未找到存档
+No saves to back up yet	暂无可备份的存档
 No settings match "{0}"	没有与“{0}”匹配的设置
 No settings match “{0}”.	没有与“{0}”匹配的设置。
 No story saves in {0}	{0} 中没有剧情存档
@@ -2520,6 +2660,7 @@ Object distance	物体绘制距离
 Object distance is set separately under {0}.	物体绘制距离已在“{0}”中单独设置。
 Object texture distance	物体纹理距离
 Objects smaller than this are hidden, so lower values keep more objects visible.	小于此值的物体会被隐藏，因此数值越低可见物体越多。
+Observe rare wildlife in the northern wilds.	在北部荒野观察稀有野生动物。
 Obsidian	黑曜石
 Ocean	海洋
 Off	关
@@ -2531,6 +2672,7 @@ Off (set on this profile)	关闭（在此配置文件中设置）
 Off by default. Native Windows + upscaler. Get Runtimes in System. RTX 50 uses NVIDIA-signed NGX. RTX 20/30/40 uses hash-pinned openNR.	默认关闭。需原生 Windows + 超分，运行库在「系统」页获取。RTX 50 用 NVIDIA 签名的 NGX，RTX 20/30/40 用哈希校验的 openNR。
 Off keeps the game's own scaler; DLSS suits NVIDIA.	关闭则使用游戏自带的缩放；DLSS 适合 NVIDIA 显卡。
 Off keeps the game's own view. Game build 1.0.2.1 only.	关闭时保留游戏自带视野。仅限游戏版本 1.0.2.1。
+Off the Grid	脱离监控
 Off uses the engine's normal budget.	关闭时使用引擎的常规预算。
 Off while stretched	画面拉伸时关闭
 Off with frame generation	帧生成开启时关闭
@@ -2540,7 +2682,11 @@ Off: DLSS Frame Generation cannot run without it.	已关闭，DLSS 帧生成无�
 Off: Start and Select act instantly; F10 opens this menu.	关闭：Start 和 Select 立即生效；按 F10 打开本菜单。
 Offer	可应用
 Official website	官方网站
+Offline progress stored in data\<title_id>\achievements.json · settings saved to lmb.toml	离线进度保存在 data\<title_id>\achievements.json · 设置保存在 lmb.toml
+Offline · update check unavailable	离线 · 无法检查更新
 Old cache may be active	旧缓存可能仍在使用
+Old shader cache deleted	旧着色器缓存已删除
+Old shader cache deleted · {0}	旧着色器缓存已删除 · {0}
 Old v0.5 cache · {0}	旧版 v0.5 缓存 · {0}
 Older	较旧
 Older NVIDIA driver ({0})	NVIDIA 驱动较旧（{0}）
@@ -2581,6 +2727,7 @@ Open Mods Folder	打开模组文件夹
 Open NVIDIA Profile Inspector and select the profile that contains vodka.exe.	打开 NVIDIA Profile Inspector，选择包含 vodka.exe 的配置文件。
 Open Runtimes	打开运行库
 Open System	打开“系统”
+Open Water	开阔水域
 Open Windows Developer Settings	打开 Windows 开发人员设置
 Open Windows Power Settings	打开 Windows 电源设置
 Open env.ini	打开 env.ini
@@ -2692,6 +2839,7 @@ Particle lighting quality	粒子光照质量
 Particle quality	粒子品质
 Particle shadows	粒子阴影
 Particles	粒子
+Partner Sync	搭档同步
 Pass	阶段
 Path encoding	路径编码
 Path to the VODKA core	VODKA 核心路径
@@ -2735,10 +2883,12 @@ Pick folder	选择文件夹
 Picks which NVIDIA image model cleans up the picture.	选择由哪个 NVIDIA 图像模型来优化画面。
 Picks which menu F10 and the controller chord open.	选择按 F10 或手柄组合键时打开哪种菜单。
 Picture	画面
+Picture Perfect	完美画面
 Picture brightness	画面亮度
 Pictures generated between the title's frames: one to five to each (2x to 6x; FSR and DittoSR make one). Needs DLSS, FSR or DittoSR upscaling.	在游戏帧之间生成 1 到 3 帧（2x 到 4x，FSR 固定生成 1 帧）。需开启 DLSS 或 FSR 超分。
 Pictures generated between the title's frames: one, two or three to each (2x to 4x; FSR is 2x; XeSS is 2x on NVIDIA/AMD and up to 4x on Intel Arc). Needs DLSS, FSR or XeSS upscaling.	在游戏帧之间生成的画面：每帧 1、2 或 3 张（2x 到 4x；FSR 为 2x；XeSS 在 NVIDIA/AMD 上为 2x，Intel Arc 上最高 4x）。需要开启 DLSS、FSR 或 XeSS 超分。
 Pictures generated between the title's frames: one, two or three to each (2x to 4x; FSR makes one). Needs DLSS or FSR upscaling.	在游戏渲染帧之间插入 1 至 3 帧（2× 至 4×，FSR 插入 1 帧）。需要启用 DLSS 或 FSR 超分辨率。
+Pilot an aircraft cleanly under key bridges.	驾驶飞行器干净地穿过关键桥梁下方。
 Pilot seat only: fire the aircraft's weapons (sends RB, the game's aircraft scheme). Unbound by default (Classic PC profile: Space, Num0).	仅驾驶座：发射飞行器武器（发送 RB，游戏原生飞行方案）。默认不绑定（经典 PC 配置：空格、小键盘 0）。
 Pilot seat only: landing gear (sends Left Stick click). Unbound by default (Classic PC profile: G).	仅驾驶座：起落架（发送左摇杆按下）。默认不绑定（经典 PC 配置：G）。
 Pilot seat only: left stick back (lift off / climb). Unbound by default (Classic PC profile: S, Num5).	仅驾驶座：左摇杆向后（起飞/爬升）。默认不绑定（经典 PC 配置：S、小键盘 5）。
@@ -2778,16 +2928,20 @@ Plays supported sounds through the controller speaker.	通过手柄扬声器播�
 Plays the game's PS5 haptic effects on the controller's actuators. USB cable only; the controller speaker stays silent.	在手柄上播放游戏原有的 PS5 触觉反馈。仅支持 USB 连接，手柄扬声器不会发声。
 Plugins	插件
 Plum	梅紫
+Point of No Return	不归点
 Point to a setting or select it to see what it does.	指向或选中某项设置以查看其作用。
+Port Authority	港务局
 Portable folder (beside launcher)	便携文件夹（启动器同级）
 Portable folder ✓	便携文件夹 ✓
 Portable mode moves your shader cache beside the launcher (cache-v07) so your install stays self-contained. Clearing the cache makes the next launch compile shaders again.	便携模式会把着色器缓存移到启动器旁边（cache-v07），让安装保持自包含。清除缓存后下次启动会重新编译着色器。
+Portable shader cache enabled	已启用便携着色器缓存
 Position	位置
 Possible cause · {0}	可能的原因 · {0}
 Post-Processing & Screen Effects	后期处理与屏幕效果
 Power Saver throttles CPU boost clocks and increases frame-time stutter. Switch to Balanced or High Performance.	节能模式会限制 CPU 加速频率并加剧帧时间卡顿。请切换到平衡或高性能。
 Powered by VIrage	由 VIrage 提供支持
 Pre-Launch	启动前
+Precision Driver	精准车手
 Prefer native PlayStation input	优先使用 PlayStation 原生输入
 Preparation complete	准备完成
 Preparation continues after setup.	完成设置后，着色器准备工作仍会继续。
@@ -2823,6 +2977,7 @@ Preset M	预设 M
 Preset M · Performance (INT8 2:4)	预设 M · 性能（INT8 2:4）
 Preset M · Precision (INT8)	预设 M · 精度（INT8）
 Preset file must be UTF-8 text	预设文件必须是 UTF-8 文本
+Preset unavailable	预设不可用
 Presets unavailable on this build	此版本无法使用预设
 Press Alt+Enter to switch between windowed and borderless.	按 Alt+Enter 在窗口和无边框模式之间切换。
 Press Esc or click × to clear search.	按 Esc 或点击 × 清除搜索。
@@ -2866,6 +3021,8 @@ Profile exported.	方案已导出。
 Profile name	方案名称
 Profile {0}	方案 {0}
 Progress Toasts	进度提示
+Progress · {0} / {1} ({2}%)	进度 · {0} / {1}（{2}%）
+Progress · {0}%	进度 · {0}%
 Projection (Default)	投影（默认）
 Projection avoids pan ghosting; Synced (GPU) uses	投影模式避免平移拖影；同步（GPU）使用
 Protected VISE core file cannot be removed individually	受保护的 VISE 核心文件不能单独删除
@@ -2874,6 +3031,7 @@ Proton folder	Proton 文件夹
 Proton prefix	Proton 前缀目录
 Proxy DLL	代理 DLL
 PsychoV	PsychoV
+Pull off your first major job together.	携手完成第一桩大任务。
 Pure high-contrast B&W	高对比度纯黑白
 Put DXR back as it was	将 DXR 恢复原状
 Puzzle drag: left stick (hold)	解谜拖动：左摇杆（按住）
@@ -2978,6 +3136,7 @@ RT denoiser tuning	光追降噪调节
 RTX 20/30 INT8 Acceleration	RTX 20/30 INT8 加速
 RTX 20/30/40 DLSS FG Unlocker	RTX 20/30/40 DLSS FG 解锁器
 RTX 20/30/40 needs Streamline and MFG-Unlocker for DLSS Frame Generation. Until they're installed, the game uses FSR.	RTX 20/30/40 系列显卡需要安装 Streamline 和 MFG-Unlocker 才能使用 DLSS 帧生成。两者都安装好之前，游戏会使用 FSR。
+RTX 20/30/40 requires FP16	RTX 20/30/40 需要 FP16
 RTX 50 cards have built-in multi frame generation. Turn off MFG Unlocker.	RTX 50 系显卡已内置多帧生成。请关闭 MFG Unlocker。
 RTX Ray Reconstruction	RTX 光线重建
 RTX Reflex 2 Frame Warp	RTX Reflex 2 帧扭曲
@@ -3039,6 +3198,10 @@ ReShade Preset	ReShade 预设
 ReShade add-on needs ReShade DX12	ReShade 插件需要 ReShade DX12
 ReShade add-on or visual preset	ReShade 插件或视觉预设
 ReShade dxgi.dll slot conflict	ReShade dxgi.dll 位置冲突
+Reach 100% total game completion across Leonida.	在莱昂尼达达成 100% 游戏总完成度。
+Reach 500 cumulative world reputation choices.	累计做出 500 次世界声望选择。
+Reach the Vice City chapter of the story.	推进到故事的罪恶城篇章。
+Reach top speed in a tuned performance car.	驾驶改装性能车达到极速。
 Read by the title; their effect on this host is not known.	游戏会读取，但在本机上的实际效果未知。
 Read in the title's code, once at start.	取自游戏代码，启动时读取一次。
 Read in the title's code.	已在游戏代码中核实效果。
@@ -3056,6 +3219,7 @@ Ready to apply · {0} MiB	可应用 · {0} MiB
 Ready to play	可以开始游戏
 Ready · unlocks DLSS Frame Gen (2×–4×) on RTX 20/30/40	就绪 · 可为 RTX 20/30/40 解锁 DLSS 2×–4× 帧生成
 Real (CPU)	真实（CPU）
+Real Estate Mogul	地产大亨
 Real uses legacy CPU camera.	真实模式使用旧版 CPU 相机。
 Rebind cancelled.	已取消重新绑定。
 Reboot Windows once	重启 Windows 一次
@@ -3100,6 +3264,7 @@ Reflex 2 backend	Reflex 2 后端
 Reflex 2 ready	Reflex 2 就绪
 Reflex Frame Warp	Reflex 帧变换
 Reflex and MFG-Unlocker on	已开启 Reflex 和 MFG-Unlocker
+Reflex requires an NVIDIA GPU. Set latency mode to Off	Reflex 需要 NVIDIA 显卡。请将延迟模式设为关闭
 Refresh	刷新
 Refreshes the game waits for between frames.	帧与帧之间等待的刷新次数。
 Refusing to touch files inside your game folder ({0}). Keep mods inside the launcher folder.	拒绝改动游戏文件夹内的文件（{0}）。请将模组放在启动器文件夹内。
@@ -3117,6 +3282,7 @@ Reload bindings.ini from disk	从磁盘重新加载 bindings.ini
 Reload settings.ini from disk	从磁盘重新加载 settings.ini
 Reload weapon, melee, or go back in menus.	装填武器、发动近战攻击或返回上一级菜单。
 Reloaded bindings.ini from disk.	已从磁盘重新加载 bindings.ini。
+Reloaded lmb.toml changes	已重新加载 lmb.toml 的修改
 Reloaded settings.ini from disk.	已从磁盘重新加载 settings.ini。
 Remember window size	记住窗口大小和最大化状态
 Remember window size and maximized state	记住窗口大小和最大化状态
@@ -3156,6 +3322,7 @@ Replaces your graphics settings and keeps window, HDR, overlay and controller ch
 Report copied.	报告已复制。
 Report issue	反馈问题
 Report saved locally	报告已保存到本地
+Report saved · {0}	报告已保存 · {0}
 Report saved.	报告已保存。
 Requested	已请求
 Requires DLSS Ray Reconstruction and a restart.	需要 DLSS 光线重建并重启游戏。
@@ -3218,6 +3385,7 @@ Restore settings	恢复设置
 Restore this backup?	还原此备份？
 Restore window	还原窗口
 Restore your previous pagefile settings	恢复之前的页面文件设置
+Restored clean-session proxies on startup: {0}	启动时已恢复纯净会话代理：{0}
 Restored snapshot {0}	已恢复快照 {0}
 Restores color in bright areas during tone mapping.	在色调映射过程中恢复亮部的色彩。
 Restores every mouse and keyboard setting and every key binding.	恢复所有鼠标键盘设置和全部按键绑定。
@@ -3229,12 +3397,14 @@ Restores the launcher when you quit the game.	退出游戏后自动还原启动�
 Restoring saves…	正在还原存档…
 Retained textures	保留的纹理
 Retry	重试
+Reunite and establish a foothold on the coast.	重聚并在海岸站稳脚跟。
 Reuse command lists	复用命令列表
 Reuse memory blocks	复用内存块
 Reuses buffers for decoded audio to reduce repeated setup work.	复用已解码音频的缓冲区以减少重复设置工作。
 Reuses lists of drawing commands to limit allocation work.	复用绘制命令列表以减少分配工作。
 Reuses the same memory when copying graphics data.	复制图形数据时复用同一块内存。
 Reveal	打开位置
+Reveal all 52 map regions across Leonida.	揭开莱昂尼达全部 52 个地图区域。
 Reverb	混响
 Reverb processing thread	混响处理线程
 Reverse scroll wheel direction for weapon/radio cycling.	反转滚轮切换武器/电台的方向。
@@ -3269,6 +3439,8 @@ Roll back	回退版本
 Roll back previous update	回滚上一个更新
 Roll back to {0}	回滚到 {0}
 Rollback v{0}	回滚到 v{0}
+Rolled back VISE to v{0}	已将 VISE 回滚到 v{0}
+Rolled back {0} files · previous version & lmb.toml restored	已回滚 {0} 个文件 · 已恢复上一版本与 lmb.toml
 Rudder yaw left while flying planes, helicopters, or blimps (Q by default).	飞机、直升机或飞艇向左偏航（默认 Q）。
 Rudder yaw right while flying planes, helicopters, or blimps (E by default).	飞机、直升机或飞艇向右偏航（默认 E）。
 Run / Sprint / Confirm	奔跑 / 冲刺 / 确认
@@ -3305,6 +3477,7 @@ SHA-256 mismatch: {0} does not match a file for {1}	SHA-256 不匹配：{0} 不�
 SHA-256: {0}…	SHA-256：{0}…
 SOUND	声音
 STEP  0{0}  /  03	步骤  0{0}  /  03
+Sample preview for toast position and chime volume.	用于预览提示位置与提示音音量。
 Samples of the screen-space reflection and occlusion.	屏幕空间反射与遮蔽的采样数。
 Save	保存
 Save Bug Bundle (Ctrl+F12)	保存错误报告包 (Ctrl+F12)
@@ -3336,6 +3509,7 @@ Saves	存档
 Saves and settings	存档和 settings.ini
 Saves and settings.ini	存档和 settings.ini
 Saves automatically. Restart the game to apply changes.	更改会自动保存。重启游戏后生效。
+Saves backed up · {0}	存档已备份 · {0}
 Saves backed up.	存档已备份。
 Saves extra RAM (~0.5-1 GB) for 16 GB PCs by trimming prewarm and streaming caches; may add slight pop-in or load hitches.	通过缩减预热与流式缓存，为 16 GB 电脑额外节省约 0.5–1 GB 内存；可能增加轻微的画面弹出或加载卡顿。
 Saves in this folder link outside it. Select the real saves folder	此文件夹中的存档链接到外部。请选择真实的存档文件夹
@@ -3353,6 +3527,7 @@ Scan cancelled	扫描已取消
 Scanning game shader archives (~1–2 min on first pass)…	正在扫描游戏着色器归档（首次约需 1–2 分钟）…
 Scanning game shader archives…	正在扫描游戏着色器归档…
 Scans LarpCity, ViceTrack, SumoNoir & Enhanced.	扫描 LarpCity、ViceTrack、SumoNoir 和 Enhanced。
+Scooter Duo	双人踏板
 Screen	屏幕
 Screen image priority	画面优先
 Screen overlay	屏幕叠加
@@ -3374,17 +3549,25 @@ Search: {0}	搜索：{0}
 Search: {0}{1}	搜索：{0}{1}
 Seasonal weather fix	季节天气修复
 Secret Achievement	隐藏成就
+Secret Achievement Unlocked	隐藏成就已解锁
+Secret Achievement Unlocked · {0}G	隐藏成就已解锁 · {0}G
 See-through shadow quality	半透明阴影品质
 See-through shadows	半透明阴影
 Select	选择
 Select 1 to 3 finished runs of the same track.	请选择同一路线上 1 到 3 次已完成的运行。
+Select DLSS upscaling or turn off Ray Reconstruction	请选择 DLSS 超分或关闭光线重建
+Select DLSS upscaling to enable DLSS 5 NR	请选择 DLSS 超分以启用 DLSS 5 NR
+Select FSR or XeSS. DLSS requires an NVIDIA RTX GPU	请选择 FSR 或 XeSS。DLSS 需要 NVIDIA RTX 显卡
 Select MFG Unlocker DLL or ZIP	选择 MFG Unlocker DLL 或 ZIP
 Select VISE Runner Bundle .zip	选择 VISE Runner Bundle .zip
 Select a VODKA core (vodka.exe) from a VODKA release first.	请先从 VODKA 版本中选择 VODKA 核心 (vodka.exe)。
+Select a different backend. Native NGX frame generation requires RTX 40 or 50	请选择其他后端。原生 NGX 帧生成需要 RTX 40 或 50 系显卡
 Select a folder with saves	选择包含存档的文件夹
+Select a frame generator supported by your GPU. This backend requires an NVIDIA RTX GPU	请选择显卡支持的帧生成器。此外部后端需要 NVIDIA RTX 显卡
 Select a mod to inspect its folder, size, loader, and tips. Drop any ZIP, script, plugin, or DLL to install automatically.	选择一个模组以查看其文件夹、大小、加载器和提示。拖入任意 ZIP、脚本、插件或 DLL 即可自动安装。
 Select a save folder	选择存档文件夹
 Select a shader replacement folder	请选择替换着色器文件夹
+Select an HDR-capable display or turn off HDR	请选择支持 HDR 的显示器或关闭 HDR
 Select an absolute installation path	请选择绝对安装路径
 Select an existing .{0} file	请选择现有的 .{0} 文件
 Select at most 3 runs.	最多选择 3 次运行。
@@ -3397,6 +3580,7 @@ Select the VODKA executable (vodka.exe)	请选择 VODKA 核心（vodka.exe）
 Select the Wine executable	选择 Wine 可执行文件
 Select the folder containing game_scarlett_master.exe	请选择包含 game_scarlett_master.exe 的文件夹
 Select the folder where the game is installed.	请选择游戏的安装文件夹。
+Select the game folder	请选择游戏文件夹
 Select your LarpCity folder	选择 LarpCity 文件夹
 Select your game folder first, then import saves	请先选择游戏文件夹，然后导入存档
 Select {0}	选择{0}
@@ -3432,6 +3616,7 @@ Set Shader Replace to Auto	将着色器替换设为自动
 Set at launch	启动时已固定
 Set it to enabled (1) for that profile only and click Apply changes.	仅为该配置文件将其设为 enabled (1)，然后点击 Apply changes。
 Set the data folder in Settings → Launcher → Folders to save settings.ini.	请在“设置 → 启动器 → 文件夹”中指定数据目录，以保存 settings.ini。
+Set the frame generation multiplier to Off or allow Frame Warp with FG	请将帧生成倍率设为关闭，或允许帧生成时使用帧扭曲
 Set this to the peak brightness of your display.	设为显示器的峰值亮度。
 Set this to your display's maximum brightness. Too high can turn highlights plain white.	设为显示器的最大亮度。过高会让高光变成纯白。
 Set to High performance.	已设为高性能。
@@ -3487,6 +3672,9 @@ Shader Compile Toast	着色器编译提示
 Shader Replace is On but bin/shader-replace is empty or missing	着色器替换已开启，但 bin/shader-replace 为空或缺失
 Shader Replacements Folder	替换着色器文件夹
 Shader cache	着色器缓存目录
+Shader cache cleared	着色器缓存已清除
+Shader cache cleared · {0}	着色器缓存已清除 · {0}
+Shader cache version recorded	已记录着色器缓存版本
 Shader compile toast	着色器编译提示
 Shader compiler installed.	已安装着色器编译器。
 Shader exclusions	着色器排除
@@ -3563,11 +3751,15 @@ Shows streaks and reflections around bright lights.	在强光周围显示光束�
 Shows the compiling-shaders status during gameplay.	游戏过程中显示着色器编译状态。
 Shows the game’s overlay effects above the scene.	在场景上方显示游戏叠加效果。
 Shows your character's view on foot and in vehicles. F7 switches views while you play. Requires game version 1.0.2.1.	以角色视角步行和驾驶。游戏中按 F7 切换视角。需要游戏版本 1.0.2.1。
+Shut down all 9 rival gang operations.	捣毁全部 9 个敌对帮派据点。
+Sibling ({0})	同目录（{0}）
 Sibling install ({0})	同级安装（{0}）
 Sign into Steam once first	请先登录一次 Steam
 Signed build · Legacy presets unavailable	签名版本 · 旧版预设不可用
 Signed runtimes & MFG-Unlocker	经过校验的运行库和 MFG-Unlocker
+Silent Approach	静默潜入
 Silver	白银
+Silver · {0}G	白银 · {0}G
 Simple	简单
 Simple / Advanced	简单 / 高级
 Single-button Focus / Special trigger (CapsLock or Mouse4 by default).	一键触发专注或特殊能力（默认 CapsLock 或鼠标键 4）。
@@ -3627,6 +3819,7 @@ Speeds up DLSS on RTX 20 and 30 series cards.	提升 RTX 20 和 30 系列显卡�
 Speeds up DLSS on RTX 20 and 30 series cards. Replaces the frame generation unlocker when active.	在 RTX 20 和 30 系列显卡上加速 DLSS。开启后会取代帧生成解锁工具。
 Speeds up DLSS on RTX 20/30 and provides DLSS Frame Generation directly without MFG Unlocker.	在 RTX 20/30 上加速 DLSS，并直接提供 DLSS 帧生成功能，无需 MFG Unlocker。
 Speeds up lookups of graphics resources used by shaders.	加速着色器使用的图形资源查找。
+Spend 100,000 across shops and services.	在商店和服务上消费 100,000。
 Sprint	冲刺
 Sprint / Confirm	冲刺 / 确认
 Sprint / Confirm (A)	冲刺 / 确认（A）
@@ -3657,12 +3850,14 @@ Startup	启动
 Startup checks	启动检查
 Startup movies	启动影片
 Startup shortcut hint	启动快捷键提示
+State Champion	全州冠军
 Status	状态
 Steam	Steam
 Steam Right Grip	Steam 右握把
 Steam account  ·  {0}	Steam 账户  ·  {0}
 Steam account {0} of {1}	Steam 账户 {0} / {1}
 Steam account · {0}	Steam 账户 · {0}
+Step in to resolve a roadside world encounter.	挺身而出解决一次路边随机事件。
 Stick response inactive on this build. Your choices are saved.	此版本不支持摇杆响应调节。你的选择已保存。
 Stick sensitivity	摇杆灵敏度
 Stock	游戏默认
@@ -3692,6 +3887,8 @@ Streaming Budget	流式加载预算
 Streaming budget	流式预算
 Streamline (Skodar)	Streamline（Skodar）
 Streamline Frame Gen	Streamline 帧生成
+Streamline on RTX 20/30 requires the external MFG Unlocker in bin/mfg, enabled with Frame Warp off	RTX 20/30 上的 Streamline 需要 bin/mfg 中的外部 MFG 解锁器，并关闭帧扭曲
+Street Legend	街头传奇
 Strength of DualSense haptic feedback.	DualSense 触觉反馈的强度。
 Strength of the motion blur, a factor on its length (the title's default is 1).	动态模糊强度，长度乘数（游戏默认 1）。
 Stretch to the window	拉伸至窗口
@@ -3705,6 +3902,7 @@ Sun Shadow Quality	太阳阴影质量
 Sun screen-space shadows	太阳屏幕阴影
 Sun shadow quality	太阳阴影品质
 Sun shadows	阳光阴影
+Sunset Over Vice	罪恶城日落
 Support VODKA	支持 VODKA
 Support VODKA on Ko-fi	在 Ko-fi 上支持 VODKA
 Supported Mods	支持的模组
@@ -3714,6 +3912,8 @@ Surface Hover	悬停表面
 Surface depth	表面凹凸
 Surface detail	表面细分
 Surface waves	水面波浪
+Survive the mid-story turning point.	挺过故事中段的转折点。
+Swamp Runner	沼泽飞驰
 Swaps left/right aiming shoulder without jumping (X by default).	切换左肩或右肩瞄准，不触发跳跃（默认 X）。
 Swaps vertical up and down look direction for 1:1 mouse aim.	反转 1:1 鼠标瞄准的上下视角方向。
 Swim Dive (Native)	游泳下潜（原生）
@@ -3774,6 +3974,12 @@ Tessellation level.	曲面细分级别。
 Tessellation of trees is off by default. Enabling it can cause flickering trees and high GPU load. Restart required.	树木曲面细分。
 Tessellation of trees.	对树木进行曲面细分。
 Tessellation of water.	水面曲面细分。
+Test Preview · Bronze	测试预览 · 青铜
+Test Preview · Gold	测试预览 · 黄金
+Test Preview · Mythic	测试预览 · 神话
+Test Preview · Silver	测试预览 · 白银
+Test Preview · {0}	测试预览 · {0}
+Test Preview · {0}G	测试预览 · {0}G
 Test Toast	测试提示
 Tests a world loading fix. Shader builds can take over an hour on AMD cards.	测试一项世界加载修复。AMD 显卡上的着色器构建可能耗时超过一小时。
 Text	文字
@@ -3927,6 +4133,7 @@ These saves are older than yours. Your newest save is from {0}.	这些存档比�
 This CPU does not advertise required x86-64-v3 (AVX2/FMA) features needed by the runtime.	此 CPU 未提供运行时所需的 x86-64-v3（AVX2/FMA）特性。
 This PC has more than one GPU. Windows may run the game on the integrated one (very slow, or 0xC0000409 crashes).	这台电脑有多块 GPU。Windows 可能使用核显运行游戏，导致性能很低或出现 0xC0000409 崩溃。
 This action is unavailable.	此操作当前不可用。
+This backend supports up to 2x	此外部后端最高支持 2x
 This build needs an x86-64-v3 CPU. Unavailable features: {0}.	此版本需要支持 x86-64-v3 的处理器。不可用的功能：{0}。
 This drive does not exist	该磁盘不存在
 This folder contains the launcher's own saves. Select the folder that holds the saves to import	此文件夹包含启动器自己的存档。请选择要导入的存档所在文件夹
@@ -3972,6 +4179,7 @@ Top right	右上
 Total commit limit ({0} MiB) meets 24 GB recommendation.	总提交限制（{0} MiB）满足 24 GB 推荐值。
 Touchpad clicks keep their normal controls.	触摸板点击保持原有操作。
 Track	路线
+Tracked offline progress.	已跟踪的离线进度。
 Tracks offline achievements and shows the Achievements tab.	追踪离线成就并显示成就标签页。
 Traffic density	车流密度
 Trainer	修改器
@@ -3995,11 +4203,13 @@ Tropical dusk & amber gold	热带暮色与琥珀金
 TrueKeys conflicts with LMB KB&M	TrueKeys 与 LMB 键鼠冲突
 Try Play again to reuse completed shaders.	请再次点击“开始游戏”以复用已准备好的着色器。
 Try again	重试
+Try all 9 distinct recreation and side activity types.	尝试全部 9 种不同的休闲与支线活动。
 Try disabling frame generation and Settings → Graphics → Frame generation → Unlock frame generation.	请尝试关闭帧生成和“设置 → 图形 → 帧生成 → 帧生成解锁工具”。
 Try one session with the Series S profile.	请尝试用 Series S 预设玩一次。
 Try this if the weather stops changing.	如果天气一直不变，请尝试开启此项。
 Try this if your PlayStation controller does not respond. Other controllers pause while it is connected.	如果 PlayStation 手柄没有响应，请尝试开启此选项。连接期间，其他手柄将暂停使用。
 Tunes how reflections and lighting are cleaned up. Default (stock) keeps ray tracing on.	调节反射与光照的降噪方式。默认（原版）会保持光线追踪开启。
+Turf Cleared	清场
 Turn DXR back on for {0}	为 {0} 重新开启 DXR
 Turn VISE back ON to load your installed scripts, plugins, and stream assets.	重新开启 VISE 以加载已安装的脚本、插件和流式资源。
 Turn back on if you see blocky edges.	如果画面边缘出现色块，请重新开启此项。
@@ -4046,6 +4256,7 @@ Turns off the sliding and fading animations in this menu.	关闭本菜单中的�
 Turns on Windows HDR for play and restores the previous setting afterward.	游玩时开启 Windows HDR，结束后恢复之前的设置。
 Turns on extra graphics debugging. This can slow the game.	开启额外的图形调试。可能会降低游戏速度。
 Two steps: point VODKA at the game and at vodka.exe. Everything else is set up for you.	只需指定游戏文件夹和 vodka.exe，其他设置由 VODKA 自动处理。
+Two-Lane Drift	双车道漂移
 Type IDs separated by commas. Enter saves, Esc cancels. Leave blank to reset.	输入以逗号分隔的 ID。Enter 保存，Esc 取消。留空则重置。
 Type fps, then Enter · On a controller use left/right (±5), then A.	输入 fps 后按 Enter · 手柄用户用左/右（±5）再用 A 确认。
 Ultimate Edition	终极版
@@ -4069,6 +4280,7 @@ Uncapped fog resolution	不限制雾分辨率
 Uncapped frame rate	不限帧率
 Unchanged by preset · {0}	预设未更改 · {0}
 Unclassified exit	未分类退出
+Uncover a hidden Leonida urban myth encounter.	发现一处隐藏的莱昂尼达都市传说事件。
 Undo	撤销
 Uneven pacing	帧节奏不稳
 Unexpected cache entry	意外的缓存条目
@@ -4080,9 +4292,12 @@ Unknown profile: {0}	未知配置：{0}
 Unknown time	未知时间
 Unlimited	无限制
 Unlock Native DLSS Frame Generation	解锁原生 DLSS 帧生成
+Unlock all 54 base achievements.	解锁全部 54 项基础成就。
 Unlock frame generation	帧生成解锁工具
 Unlocked	已解锁
 Unlocked ({0})	已解锁（{0}）
+Unlocked via title progress.	通过游戏进度解锁。
+Unlocked · {0}	已解锁 · {0}
 Unlocks native Streamline DLSS Frame Generation (2×–4×) on GeForce RTX 20/30/40 series (dashdogy/MFG-Unlocker).	为 GeForce RTX 20/30/40 系列解锁原生 Streamline DLSS 2×–4× 帧生成（dashdogy/MFG-Unlocker）。
 Unsafe install directory	不安全的安装目录
 Unsafe path (Zip-Slip) in VISE archive	VISE 压缩包中存在不安全路径（Zip-Slip）
@@ -4108,16 +4323,23 @@ Update	更新
 Update & Restart	更新并重启
 Update / Check	更新 / 检查
 Update NVIDIA driver to 576.00+	将 NVIDIA 驱动更新到 576.00+
+Update acknowledged	已确认更新
+Update available ({0})	有可用更新（{0}）
 Update available: v{0} · Press F4 or Insert in-game for trainer	有可用更新：v{0} · 游戏内按 F4 或 Insert 打开修改器
+Update available: {0}	有可用更新：{0}
 Update available: {0} -> {1} (channel={2}, source={3}, url={4})	有可用更新：{0} -> {1}（通道={2}，来源={3}，链接={4}）
 Update channel	更新通道
+Update check failed · {0}	检查更新失败 · {0}
+Update check failed: {0}	检查更新失败：{0}
 Update check skipped ({0}) [channel={1}]: {2}	已跳过更新检查（{0}）[通道={1}]：{2}
+Update check stopped	已停止检查更新
 Update failed · Select to retry	更新失败 · 点击重试
 Update the NVIDIA driver to 610.88 or newer	请把 NVIDIA 驱动更新到 610.88 或更高版本
 Update v{0}	更新至 v{0}
 Updated to v{0} — restarting VODKA…	已更新至 v{0}，正在重启 VODKA…
 Updated to {0} — saves, settings, and shader cache kept (no recompile needed).	已更新到 {0} — 存档、设置和着色器缓存均保留（无需重新编译）。
 Updated {0}	已更新 {0}
+Updated {0} files · saves and lmb.toml kept · Restart the launcher	已更新 {0} 个文件 · 存档与 lmb.toml 已保留 · 请重启启动器
 Updates	版本更新
 Updating NVIDIA profile	正在更新 NVIDIA 配置文件
 Updating…	正在更新…
@@ -4131,13 +4353,16 @@ Upscaling & FG	超分与帧生成
 Upscaling & Frame Gen	超分辨率与帧生成
 Upscaling mode	超分辨率模式
 Upscaling quality	超分辨率质量
+Urban Legend	都市传说
 Use Beer RR for raw reflections.	请使用 Beer RR 获取原始反射。
 Use DLSS to denoise ray-traced reflections and shadows. Requires nvngx_dlssd.dll. The title's spatial filters are configured at startup.	用 DLSS 对光线追踪反射和阴影降噪。需要 nvngx_dlssd.dll。游戏的空间滤镜在启动时配置。
 Use High performance GPU	使用高性能 GPU
+Use Streamline at 2x or higher on RTX 20/30 or 3x or higher on RTX 40, with the unlocker available and Frame Warp off	RTX 20/30 请使用 Streamline 2x 及以上，RTX 40 请使用 3x 及以上，并确保解锁器可用且关闭帧扭曲
 Use System → Logs → Open Logs Folder to check the last error before the game closed.	请打开“系统 → 日志 → 打开日志文件夹”，查看游戏退出前的最后一条错误。
 Use Windows display language	使用 Windows 显示语言
 Use a profile name of 1 to 40 characters.	方案名称应为 1 到 40 个字符。
 Use absolute local NGX model folders without redirects	请使用不带重定向的本地 NGX 模型绝对路径
+Use an NVIDIA RTX GPU or disable DLSS 5 NR	请使用 NVIDIA RTX 显卡或关闭 DLSS 5 NR
 Use bundled core	使用随附的核心
 Use bundled vodka.exe	使用随附的 vodka.exe
 Use defaults	使用默认设置
@@ -4174,6 +4399,7 @@ Uses ray tracing for shadows of moving objects.	对移动物体的阴影使用�
 Uses the game's motion to generate frames at 2×–6×.	利用游戏动态生成 2×–6× 插帧。
 Uses the game’s color, turns the light off or picks a fixed color.	使用游戏颜色、关闭灯光，或选择固定颜色。
 Uses what is visible on screen to draw reflections on water.	使用屏幕可见内容绘制水面反射。
+Using FP16 because bin/dlssnr/fp8 is missing	由于缺少 bin/dlssnr/fp8，正在使用 FP16
 Using RR Mode	正在使用 RR 模式
 VIDEO MEMORY	显存
 VISE Core	VISE 核心
@@ -4189,7 +4415,10 @@ VISE archive exceeds maximum allowed size (100 MiB)	VISE 压缩包超出最大�
 VISE enabled	VISE 已启用
 VISE is not installed	VISE 未安装
 VISE is paused — scripts & plugins won't load	VISE 已暂停 — 脚本和插件不会加载
+VISE is up to date (v{0})	VISE 已是最新（v{0}）
 VISE paused (xinput1_4.dll.off) — scripts and plugins will not load.	VISE 已暂停（xinput1_4.dll.off）— 脚本和插件将不会加载。
+VISE v{0} available — click Update to install	VISE v{0} 可用 — 点击“更新”安装
+VISE v{0} installed ({1} files)	VISE v{0} 已安装（{1} 个文件）
 VIrage failed ({0})	VIrage 运行失败（{0}）
 VIrage produced no report	VIrage 未生成报告
 VODKA	VODKA
@@ -4224,10 +4453,13 @@ VRAM is full	显存已满
 VRAM limit	显存上限
 VRAM nearly full	显存即将耗尽
 VSync	垂直同步 (VSync)
+VSync at 60 Hz or below limits frame generation to 2x	垂直同步为 60 Hz 或更低时，帧生成上限为 2x
 VSync frame divider (1 = full refresh rate, 2 = half).	垂直同步（VSync）分频系数（1 = 完整刷新率，2 = 一半）。
+Vanilla (Game)	原版（游戏）
 Variable-rate shading	可变速率着色
 Variable-rate shading.	可变速率着色（VRS）。
 Variant {0}	变体 {0}
+Vault Cracker	金库大盗
 Vehicle	车辆
 Vehicle Camera Auto-Center	载具镜头自动回正
 Vehicle Drive-By Aim	车内扫射瞄准
@@ -4262,6 +4494,7 @@ Vertical sync	垂直同步
 Vibration in the adaptive triggers.	自适应扳机的震动。
 Vice	Vice
 Vice City Pack	罪恶城内容包
+Vice Lights	罪恶城灯火
 Video Memory Limit	显存限制
 Video memory budget	显存预算
 Video memory limit	显存限制
@@ -4278,6 +4511,7 @@ Vignette (Dark Edges)	暗角（暗边）
 Violet	紫罗兰
 Virtual memory ran out.	虚拟内存已耗尽。
 Visibility shaders first	优先可见性着色器
+Visit a club and take in a full late-night set.	去夜店完整欣赏一场深夜演出。
 Visual	视觉
 Visuals	视觉
 Vodka	Vodka
@@ -4297,6 +4531,7 @@ Wait for shader preparation to finish.	请等待着色器准备完成。
 Wait for the current operation	请等待当前操作完成
 Wait for the current task to finish before changing profiles.	请等当前任务完成后再切换方案。
 Wait for the current task to finish before updating.	请等当前任务完成后再更新。
+Wait for the shader cache carry-over to finish	请等待着色器缓存迁移完成
 Waiting for depth and motion vectors from DLSS, FSR or XeSS.	正在等待来自 DLSS、FSR 或 XeSS 的深度与运动矢量。
 Waiting for driver confirmation	等待驱动确认
 Waits for graphics work to be ready, either fully or for a set number of milliseconds.	等待图形工作准备就绪，可完全等待或等待指定毫秒数。
@@ -4366,6 +4601,8 @@ Why?	为什么？
 Wider or narrower camera view in first person.	扩大或缩小第一人称视野。
 Width of the reflection on water, in pixels.	水面倒影的宽度（像素）。
 Width of the water reflection.	水面反射宽度。
+Win a big payout at a local wagering venue.	在当地博彩场所赢得一笔巨额奖金。
+Win all 14 drone race courses.	赢得全部 14 条无人机竞速赛道。
 Window	窗口
 Window & Input	窗口与输入
 Window Mode	窗口模式
@@ -4432,12 +4669,14 @@ Xbox X: jump/climb/melee on foot, switch weapon in vehicles.	Xbox X：步行时�
 Xbox Y button.	Xbox Y 键。
 Xbox Y: enter, hijack, or exit vehicles.	Xbox Y：进入、劫取或离开载具。
 XeSS	XeSS
+XeSS 3x and 4x require Intel Arc	XeSS 3x 和 4x 需要 Intel Arc 显卡
 XeSS answers.	由 XeSS 提供。
 XeSS files are missing. With XeSS enabled, start the game once from launcher.cmd to download them.	缺少 XeSS 文件。启用 XeSS 时，请先用 launcher.cmd 启动游戏一次以下载这些文件。
 XeSS frame generation	XeSS 帧生成
 XeSS frame generation is unavailable. Enable it at startup with libxess_fg.dll and libxell.dll installed.	XeSS 帧生成不可用。请在装好 libxess_fg.dll 与 libxell.dll 后于启动时开启。
 XeSS replaces NVIDIA or AMD frame generation. 3× and 4× need Intel Arc.	XeSS 会替代 NVIDIA 或 AMD 的帧生成。3× 和 4× 需要 Intel Arc 显卡。
 XeSS stays on until you restart the game. Auto then picks DLSS or FSR.	XeSS 会保持开启直到重启游戏。之后自动模式会选择 DLSS 或 FSR。
+XeSS supports up to 4x on Intel Arc	XeSS 在 Intel Arc 上最高支持 4x
 XeSS upscaling and frame generation.	XeSS 超分辨率和帧生成。
 Yaw left in aircraft when KeyboardDriving=1 (Space fires RB when Q is yaw).	KeyboardDriving=1 时飞机左偏航（Q 为偏航时 Space 触发 RB）。
 Yaw right in aircraft when KeyboardDriving=1 (default E; Delete disables).	KeyboardDriving=1 时飞机右偏航（默认 E；Delete 可解除）。
@@ -4548,6 +4787,7 @@ lower Texture Detail (-1 or -2)	将纹理细节降低 1 或 2 级
 lower Upscaler Mode to Balanced or Performance	将超分辨率模式调为平衡或性能
 manual	手动
 medium	中
+mods folder	mods 文件夹
 ms	毫秒
 mvfg	MVFG
 named by no pool	未归属显存
@@ -4633,6 +4873,8 @@ xbox	Xbox
 xess	XeSS
 {0} (Custom)	{0}（自定义）
 {0} / {1}	{0} / {1}
+{0} / {1} Unlocked	{0} / {1} 已解锁
+{0} / {1} Unlocked · {2} / {3} G	{0} / {1} 已解锁 · {2} / {3} G
 {0} / {1} verified · SHA-256	已校验 {0}/{1} 项 · SHA-256
 {0} B	{0} B
 {0} FPS · {1} ms	{0} 帧/秒 · {1} 毫秒
@@ -4661,6 +4903,7 @@ xess	XeSS
 {0} has no {1}. The game closes a few seconds after it starts without them.	{0} 缺少 {1}。缺少这些文件时游戏会在启动几秒后关闭。
 {0} hex	{0}的十六进制颜色值
 {0} holds every file the game needs.	{0} 包含游戏所需的全部文件。
+{0} imported	导入 {0} 项
 {0} inherits DXR Off from the NVIDIA global profile, so the game cannot use ray tracing.	{0} 从 NVIDIA 全局配置文件继承了“DXR 关闭”，因此游戏无法使用光线追踪。
 {0} is {1}; the supported build has {2} bytes.	{0} 为 {1}；受支持的版本大小为 {2} 字节。
 {0} issues	{0} 个问题
@@ -4686,6 +4929,7 @@ xess	XeSS
 {0} slots	{0} 个存档位
 {0} threads	{0} 个线程
 {0} to look at	{0} 项需关注
+{0} upgraded	升级 {0} 项
 {0} {1} + {0} FG 2×	{0} {1}模式 + {0} 2× 帧生成
 {0} {1}× paused{2}	{0} {1}× 已暂停{2}
 {0} · +{1} more	{0} · 另有 {1} 项
@@ -4695,6 +4939,7 @@ xess	XeSS
 {0} · {1} VRAM	{0} · {1} 显存
 {0} · {1} · newest {2}	{0} · {1} · 最近保存时间：{2}
 {0} × {1} · {2} Hz {3} · HDR {4} nits	{0} × {1} · {2} Hz {3} · HDR {4} 尼特
+{0}, +{1} more	{0}，另有 {1} 个
 {0}. Open the run folder to inspect runner-errors.log.	{0}。请打开本次运行的文件夹，查看 runner-errors.log。
 {0}. Review {1} under PC recommendations in System and try again.	{0}。请在“系统 → 电脑优化建议”中检查以下项目后重试：{1}。
 {0}. VODKA is tuned and tested on NVIDIA only.	{0}。VODKA 仅在 NVIDIA 显卡上优化和测试。

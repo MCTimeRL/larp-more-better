@@ -483,7 +483,7 @@ impl AppState {
         );
         let badge = Rect::new(x + 47., y + 25., 46., 30.);
         p.gradient(badge, GRAD, 45., 8.);
-        p.text_center("LMB", badge.x + badge.w * 0.5, y + 47., ty(14.), DARK);
+        p.text_center_raw("LMB", badge.x + badge.w * 0.5, y + 47., ty(14.), DARK);
         label(p, "LAUNCHER", badge.right() + 11., y + 48., 22., WHITE);
         if (self.game_running && self.page != Page::Home) || self.launch.is_some() {
             self.banner_strip(p, Rect::new(x + 35., y + 66., 1210., 34.), &Banner {
@@ -658,10 +658,11 @@ impl AppState {
         label(p, "Quality preset", x + 48., y + 531., 17., SUB);
         if self.beer_rr_offered() {
             let on = beer_rr::is_on(&self.settings);
+            let pill = larp_ui::i18n::tr(beer_rr::PILL);
             let text = if on {
-                format!("{} ✓", beer_rr::PILL)
+                format!("{pill} ✓")
             } else {
-                beer_rr::PILL.to_string()
+                pill.into_owned()
             };
             let w = p.measure(&text, ty(15.), false) + 32.;
             self.button(p, BEER_RR, Rect::new(x + 200., y + 509., w, 32.), &text, on);

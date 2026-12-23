@@ -1487,7 +1487,11 @@ impl AppState {
         if row.key == "rr_raw" && v == "on" {
             return self.enable_beer_rr();
         }
-        let note = format!("{} · {}", row.title, row.label(v));
+        let note = format!(
+            "{} · {}",
+            larp_ui::i18n::tr(row.title),
+            larp_ui::i18n::tr(&row.label(v))
+        );
         self.edit(&note, |cfg| {
             if row.grants_addon() {
                 frontier::canonicalize_addons(cfg);

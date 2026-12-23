@@ -1803,7 +1803,7 @@ fn notice_message(
             match settings.known(quality) {
                 Some(mode) if mode != value::RT_STOCK => Line::format(format_args!(
                     "Beer RR on: DLSS + Ray Reconstruction + RT {} (restart to apply)",
-                    settings.label(quality)
+                    larp_ui::i18n::tr(settings.label(quality))
                 )),
                 _ => Line::format(format_args!(
                     "Beer RR on: DLSS + Ray Reconstruction (restart to apply)"
@@ -1829,17 +1829,17 @@ fn notice_message(
         (ToastKind::Achievement(n), _, _) => Line::format(format_args!("{}", n.title.as_str())),
         (ToastKind::ApplyFailed(id), _, _) => Line::format(format_args!(
             "Couldn't change {}, kept {}",
-            id.spec().label,
-            settings.label(id)
+            larp_ui::i18n::tr(id.spec().label),
+            larp_ui::i18n::tr(settings.label(id))
         )),
         (ToastKind::SaveFailed(id), _, _) => Line::format(format_args!(
             "{} changed but couldn't be saved",
-            id.spec().label
+            larp_ui::i18n::tr(id.spec().label)
         )),
         (_, Some((id, _, new)), 1) => Line::format(format_args!(
             "Auto-Fix: {} turned {}",
-            id.spec().label,
-            id.spec().options.get(new as usize).copied().unwrap_or("")
+            larp_ui::i18n::tr(id.spec().label),
+            larp_ui::i18n::tr(id.spec().options.get(new as usize).copied().unwrap_or(""))
         )),
         (_, _, n) => Line::format(format_args!("Auto-Fix changed {n} settings")),
     }

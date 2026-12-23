@@ -370,6 +370,50 @@ impl<'a> Painter<'a> {
         self.text(s, cx - w * 0.5, baseline, token, color, false);
     }
 
+    /// Draws `s` without passing it through the translation table (brand marks and logos).
+    pub fn text_raw(
+        &mut self,
+        s: &str,
+        x: f32,
+        baseline: f32,
+        token: TypeToken,
+        color: Rgba,
+        tabular: bool,
+    ) -> f32 {
+        let px = self.text_px(token);
+        let clip = self.clip();
+        let (ox, oy) = (self.tx(x).round(), self.ty(baseline).round());
+        let packet = &mut *self.packet;
+        let mut error = None;
+        let width = self
+            .text
+            .layout(s, weight(token), px, tabular, ox, oy, |g| {
+                let w = (g.uv[2] - g.uv[0]) as f32;
+                let h = (g.uv[3] - g.uv[1]) as f32;
+                let mut quad = q(
+                    Kind::Glyph,
+                    [g.x as f32, g.y as f32, g.x as f32 + w, g.y as f32 + h],
+                    color,
+                );
+                quad.uv = g.uv;
+                quad.clip = clip;
+                if let Err(e) = packet.push_quad(quad) {
+                    error.get_or_insert(e);
+                }
+            });
+        if let Some(e) = error {
+            self.fail(e);
+        }
+        width / self.s
+    }
+
+    /// Centered [`Self::text_raw`], with the width measured untranslated.
+    pub fn text_center_raw(&mut self, s: &str, cx: f32, baseline: f32, token: TypeToken, color: Rgba) {
+        let px = self.text_px(token);
+        let w = self.text.measure(s, weight(token), px, false) / self.s;
+        self.text_raw(s, cx - w * 0.5, baseline, token, color, false);
+    }
+
     fn wrap_lines(
         &mut self,
         s: &str,
