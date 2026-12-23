@@ -2,7 +2,7 @@
   +{0} more	  +{0} 项
  (will be created on edit)	（修改后将自动创建）
  Controls 	 控制 
- Mods or VISE were active during this session — try Relaunch Without Mods to rule out a mod crash.	 本次会话期间修改器或 VISE 处于启用状态 — 请尝试“无修改器重新启动”以排除模组崩溃。
+ Mods or VISE were active during this session — try Relaunch Without Mods to rule out a mod crash.	 本次运行启用了模组或 VISE。请尝试“禁用模组并重启”，排查崩溃是否由模组引起。
  Picture 	 画面 
  Untested 	 未测试 
  Your previous VODKA saves were kept in {0}.	 之前的 VODKA 存档已保留在 {0}。
@@ -728,8 +728,8 @@ Classic shows feature chips and an expanded frametime graph.	经典样式显示�
 Clean ({0} VODKA shader files, no foreign shader packs).	检查通过，共有 {0} 个 VODKA 着色器文件，未发现其他着色器包。
 Clean Duplicate	清理重复项
 Clean Getaway	干净脱身
-Clean Session (No Mods)	纯净会话（不加载修改器）
-Clean Session ON · Mods bypassed	纯净会话开启 · 已绕过修改器
+Clean Session (No Mods)	纯净会话（不加载模组）
+Clean Session ON · Mods bypassed	纯净会话开启 · 已跳过模组
 Clean exit	正常退出
 Clean up old v0.5 shader cache · {0}	清理旧版 v0.5 着色器缓存 · {0}
 Cleaned disabled duplicate copy	已清理已禁用的重复副本
@@ -1666,7 +1666,7 @@ Graphics Preset	画质预设
 Graphics and performance	图形与性能
 Graphics card	显卡
 Graphics card budget	显卡预算
-Graphics device hung. Try a clean session without frame generation or mods.	图形设备挂起。请尝试关闭帧生成和修改器的纯净会话。
+Graphics device hung. Try a clean session without frame generation or mods.	图形设备挂起。请尝试关闭帧生成并禁用模组后重新启动。
 Graphics device removed. Check GPU driver and NVIDIA shader heap size.	图形设备被移除。请检查 GPU 驱动和 NVIDIA 着色器堆大小。
 Graphics device reset · Reconnecting	图形设备重置 · 正在重新连接
 Graphics preset	图形预设
@@ -2389,9 +2389,9 @@ Modified from default	已修改默认值
 Mods	模组
 Mods are off	模组已关闭
 Mods folder	模组文件夹
-Mods · Open Mods tab	修改器 · 打开修改器标签页
-Mods: VISE + {0} active · Clean Session OFF	修改器：VISE + {0} 已启用 · 纯净会话关闭
-Mods: {0} active · Clean Session OFF	修改器：{0} 已启用 · 纯净会话关闭
+Mods · Open Mods tab	模组 · 打开模组页
+Mods: VISE + {0} active · Clean Session OFF	模组：VISE + {0} 个已启用 · 纯净会话关闭
+Mods: {0} active · Clean Session OFF	模组：{0} 个已启用 · 纯净会话关闭
 Monitor	显示器
 More actions for {0}	{0} 的更多操作
 More launch options	更多启动选项
@@ -3269,7 +3269,7 @@ Refresh	刷新
 Refreshes the game waits for between frames.	帧与帧之间等待的刷新次数。
 Refusing to touch files inside your game folder ({0}). Keep mods inside the launcher folder.	拒绝改动游戏文件夹内的文件（{0}）。请将模组放在启动器文件夹内。
 Reinhard	Reinhard
-Relaunch Without Mods	无修改器重新启动
+Relaunch Without Mods	禁用模组并重启
 Release Notes	更新日志
 Release held resources	释放占用的资源
 Relights the picture after upscaling. Requires the model and DLSS or DLAA. Experimental.	在超分后重新打光画面。需要模型及 DLSS 或 DLAA。实验性。
