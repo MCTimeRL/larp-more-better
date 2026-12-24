@@ -96,7 +96,7 @@ A profile with that name already exists.	已存在同名方案。
 A runs the full network. B uses less GPU time.	A 运行完整网络。B 占用更少的 GPU 时间。
 A second sharpening strength, of the advanced part; no reader of it was found.	高级设置中的第二锐化强度，未发现读取方。
 A steady lower limit can feel smoother than a higher frame rate that jumps around.	稳定且较低的帧率上限，往往比忽高忽低的帧率更顺滑。
-A steady lower limit feels smoother than an unstable higher frame rate. 120 adds CPU load.	自动模式上限为 60 FPS。旧款 CPU 可尝试 40 + 2 倍帧生成。120 会增加 CPU 负载。
+A steady lower limit feels smoother than an unstable higher frame rate. 120 adds CPU load.	稳定的较低帧率上限，往往比忽高忽低的较高帧率更顺滑。120 会增加 CPU 负载。
 A variant uses a different console profile. Prepare shaders for both profiles if needed.	某个变体使用了不同的主机配置。如有需要，请为两种配置都准备好着色器。
 ACES	ACES
 ACHIEVEMENT SETTINGS	成就设置
@@ -350,10 +350,10 @@ Auto holds the camera free for 1.5s after mouse motion (GTA V PC feel). F8 cycle
 Auto keeps game filtering. Lower values can reveal noise in reflected light.	自动保留游戏过滤。较低数值可能让反射光中的噪点更明显。
 Auto keeps the camera free for 1.5 seconds after mouse movement. Press F8 to switch modes.	自动模式下，移动鼠标后镜头会保持自由视角 1.5 秒。按 F8 切换模式。
 Auto keeps your input overrides. Try SDL if your controller does not respond.	自动模式会保留自定义输入设置。如果控制器没有响应，请尝试 SDL。
-Auto picks for you: Streamline (Skodar) on RTX 40/50 with DLSS (RTX 20/30 too once the MFG Unlocker is installed), XeSS when XeSS is the upscaler, and FSR on AMD, Intel and everything else. Streamline (Skodar) is NVIDIA DLSS frame generation with multi-frame. DLSS NGX is the older NVIDIA path, 2x only. MVFG is the engine's own generator, 2x to 6x on any GPU. FSR runs on any GPU at 2x. XeSS reaches 4x on Intel Arc.	自动为你选择：在 RTX 40/50 上使用 DLSS 时选 Streamline（Skodar）（RTX 20/30 安装 MFG Unlocker 后也可用）；放大器为 XeSS 时选 XeSS；AMD、Intel 及其他显卡选 FSR。Streamline（Skodar）是 NVIDIA 的多帧 DLSS 帧生成。DLSS NGX 是较旧的 NVIDIA 路径，仅支持 2 倍。MVFG 是引擎自带的生成器，任何显卡均可 2 倍至 6 倍。FSR 在任何显卡上以 2 倍运行。XeSS 在 Intel Arc 上可达 4 倍。
+Auto picks for you: Streamline (Skodar) on RTX 40/50 with DLSS (RTX 20/30 too once the MFG Unlocker is installed), XeSS when XeSS is the upscaler, and FSR on AMD, Intel and everything else. Streamline (Skodar) is NVIDIA DLSS frame generation with multi-frame. DLSS NGX is the older NVIDIA path, 2x only. MVFG is the engine's own generator, 2x to 6x on any GPU. FSR runs on any GPU at 2x. XeSS reaches 4x on Intel Arc.	自动为你选择：在 RTX 40/50 上使用 DLSS 时选 Streamline（Skodar）（RTX 20/30 安装 MFG Unlocker 后也可用）；超分辨率为 XeSS 时选 XeSS；AMD、Intel 及其他显卡选 FSR。Streamline（Skodar）是 NVIDIA 的多帧 DLSS 帧生成。DLSS NGX 是较旧的 NVIDIA 路径，仅支持 2 倍。MVFG 是引擎自带的生成器，任何显卡均可 2 倍至 6 倍。FSR 在任何显卡上以 2 倍运行。XeSS 在 Intel Arc 上可达 4 倍。
 Auto scales text and controls to fit the window.	选择「自动」后，文字和控件会随窗口大小缩放。
 Auto selects Quality on Series S and Performance on Series X.	自动模式在 Series S 上选择“质量”，在 Series X 上选择“性能”。
-Auto turns the built-in multi-frame generation unlocker on for RTX 40 (2x to 6x). On also loads an external mfg\ DLL if present (RTX 30/20, needs NVIDIA Streamline's files in the streamline folder). Off turns the built-in unlocker off.	加载多帧生成解锁器（mfg 文件夹中的 winmm.dll），用于不支持 DLSS 多帧生成的显卡。需要在 streamline 文件夹中放入 NVIDIA Streamline 的文件（sl.interposer.dll 及其插件）。
+Auto turns the built-in multi-frame generation unlocker on for RTX 40 (2x to 6x). On also loads an external mfg\ DLL if present (RTX 30/20, needs NVIDIA Streamline's files in the streamline folder). Off turns the built-in unlocker off.	自动：在 RTX 40 上开启内置多帧生成解锁器（2x 至 6x）。开：还会加载外部 mfg\ 文件夹中的 DLL（RTX 30/20，需要在 streamline 文件夹中放入 NVIDIA Streamline 的文件）。关：关闭内置解锁器。
 Auto waits 1.5 s after you move the mouse.	自动模式在移动鼠标 1.5 秒后回正。
 Auto warns only when VRAM, memory or shader compiling hurts FPS (F11 hides it). Always shows what limits FPS at the top. Off: none.	“自动”仅在显存、系统内存或着色器编译导致帧率下降时提醒你，按 F11 可隐藏提醒。“始终显示”会在屏幕顶部显示限制帧率的因素。“关闭”则不显示提醒。
 Auto warns when memory or shader compilation slows the game. Always shows what limits FPS. F11 dismisses a warning.	“自动”会在内存或显存不足、编译着色器导致游戏变慢时发出提醒。“始终显示”会指出限制帧率的原因。按 F11 关闭提醒。
@@ -1066,7 +1066,7 @@ Dark screen edges	屏幕边缘暗化
 Dark volcanic charcoal & orange	深炭色配橙色
 Darkens corners when aiming or driving fast.	瞄准或高速驾驶时，画面四角会变暗。
 Darkens edges when aiming or moving fast.	瞄准或快速移动时压暗屏幕边缘。
-Darkens the borders of the image. If the edges look blocky with this off, turn it back on.	去除画面暗边。若边缘出现方块，请重新开启暗边。
+Darkens the borders of the image. If the edges look blocky with this off, turn it back on.	压暗画面边缘。关闭后若边缘出现方块，请重新开启。
 Darkens the borders of the picture. If the edges look blocky with this off, turn it back on.	压暗画面边缘。关闭后若边缘出现色块，请重新开启。
 Darkens the corners of the picture.	压暗画面四角。
 Darkens the corners of the screen.	让画面四角变暗。
@@ -1166,7 +1166,7 @@ Disabled vise-mnk.asi	已禁用 vise-mnk.asi
 Disabled {0}	已禁用 {0}
 Disables frame generation.	禁用帧生成。
 Discover and complete all 18 meditation spots.	发现并完成全部 18 处冥想点。
-Disk space for decompressed game data, which speeds up loading.	限制 DirectStorage 磁盘缓存可保留的已解码数据量。
+Disk space for decompressed game data, which speeds up loading.	用于存放解压后游戏数据的磁盘空间，可加快加载速度。
 Disk space for recently loaded game data.	用于缓存最近加载的游戏数据的磁盘空间。
 Dismiss	关闭
 Dismiss notice	关闭提示
@@ -1296,7 +1296,7 @@ Enabled	已启用
 Enabled in Windows settings but still inactive on this card. You may need to restart Windows.	已在 Windows 设置中开启，但尚未在此显卡上生效。可能需要重启 Windows。
 Enabled in Windows settings. The current state could not be checked.	已在 Windows 设置中开启。无法检查当前状态。
 Enabled — sign out or reboot Windows once to activate.	已启用 — 注销或重启 Windows 一次后激活。
-Enables DLSS Frame Generation on RTX 20 and 30 series, and 3× and 4× on RTX 40 series. RTX 50 series doesn’t need it. On RTX 20 and 30 series it loads with the game, so you can turn on DLSS Frame Generation in F10 without a restart. If openNR (DLSS 5) is on, it loads only when DLSS Frame Generation is already selected. Otherwise, switching to DLSS Frame Generation needs a restart.	在 RTX 20/30 上关闭 DLSS INT8 时启用 DLSS 帧生成，并在 RTX 40 上解锁 3× 和 4× 多帧生成。RTX 40 的 2× 模式和 RTX 50 的所有模式均无需此工具。在 RTX 20/30 上，它会随游戏一起加载，因此无需重启即可在 F10 中开启 DLSS 帧生成。如果 openNR（DLSS 5）已开启，则仅在已选择 DLSS 帧生成时加载。否则，切换到 DLSS 帧生成需要重启。
+Enables DLSS Frame Generation on RTX 20 and 30 series, and 3× and 4× on RTX 40 series. RTX 50 series doesn’t need it. On RTX 20 and 30 series it loads with the game, so you can turn on DLSS Frame Generation in F10 without a restart. If openNR (DLSS 5) is on, it loads only when DLSS Frame Generation is already selected. Otherwise, switching to DLSS Frame Generation needs a restart.	在 RTX 20 和 30 系显卡上启用 DLSS 帧生成，并在 RTX 40 系显卡上解锁 3× 和 4×。RTX 50 系显卡无需此工具。在 RTX 20/30 上，它会随游戏一起加载，因此无需重启即可在 F10 中开启 DLSS 帧生成。如果 openNR（DLSS 5）已开启，则仅在已选择 DLSS 帧生成时加载。否则，切换到 DLSS 帧生成需要重启。
 Enables DLSS Frame Generation on RTX 20/30 when DLSS INT8 is off and unlocks 3×/4× Multi Frame Generation on RTX 40. RTX 40 at 2× and all RTX 50 modes work without it.	在 RTX 20/30 上关闭 DLSS INT8 时启用 DLSS 帧生成，并在 RTX 40 上解锁 3× 和 4× 多帧生成。RTX 40 的 2× 模式和 RTX 50 的所有模式均无需此工具。
 Enables DLSS frame generation on RTX 20, 30 and 40 series cards.	在 RTX 20、30 和 40 系列显卡上启用 DLSS 帧生成。
 Enables PC driving and flight controls. Press F5 in game to toggle.	启用 PC 驾驶和飞行操作。游戏中按 F5 切换。
@@ -3119,9 +3119,9 @@ RAM running at base JEDEC speed ({0} MT/s)	内存运行在基础 JEDEC 频率（
 RAM {0}, swap {1}, free cache space {2}	内存 {0}，交换空间 {1}，缓存可用空间 {2}
 RCAS (default) or NIS with DLSS and FSR. CAS requires DLSS. Switches live.	DLSS 和 FSR 支持 RCAS（默认）和 NIS。CAS 仅适用于 DLSS。可在游戏中实时切换。
 RCAS and NIS work with DLSS and FSR. CAS needs DLSS.	RCAS 和 NIS 支持 DLSS 与 FSR。CAS 仅支持 DLSS。
-RCAS looks most natural. CAS brings out fine detail. NIS sharpens edges hardest.	RCAS 效果自然，CAS（DLSS）突出细节，NIS 锐化边缘。
-RCAS looks natural, CAS (DLSS) boosts detail, NIS sharpens edges.	RCAS 效果自然，CAS（DLSS）突出细节，NIS 锐化边缘。
-RCAS reduces halos. CAS (DLSS) brings out fine detail. NIS sharpens edges.	RCAS 可减少边缘光晕，CAS (DLSS) 可突出细节。NIS 可锐化边缘。
+RCAS looks most natural. CAS brings out fine detail. NIS sharpens edges hardest.	RCAS 效果自然，CAS（FidelityFX）突出细节，NIS 锐化边缘。
+RCAS looks natural, CAS (DLSS) boosts detail, NIS sharpens edges.	RCAS 效果自然，CAS（FidelityFX）突出细节，NIS 锐化边缘。
+RCAS reduces halos. CAS (DLSS) brings out fine detail. NIS sharpens edges.	RCAS 可减少边缘光晕，CAS（FidelityFX）可突出细节。NIS 可锐化边缘。
 RECOMMENDED	推荐
 RMB	鼠标右键
 RR	RR
@@ -3359,7 +3359,7 @@ Resolution of lens flares as a fraction of the screen size.	镜头光晕分辨�
 Resolution of lens flares, as a power-of-two division of the screen.	镜头光晕分辨率，按屏幕的 2 的幂次缩放。
 Resolution of shadows cast by the sun and moon.	太阳和月亮投射阴影的分辨率。
 Resolution of shadows from lamps and headlights.	路灯和车灯投射阴影的分辨率。
-Resolution of the shadows of see-through surfaces: low is a quarter, medium and ultra a half, high the full one.	半透明表面的阴影品质。
+Resolution of the shadows of see-through surfaces: low is a quarter, medium and ultra a half, high the full one.	半透明表面阴影的分辨率：低为 1/4，中和极高为 1/2，高为完整分辨率。
 Resolution scale	分辨率缩放比例
 Restart	重启
 Restart VODKA and press Recheck all.	重启 VODKA 并点击“全部重新检查”。
@@ -4930,7 +4930,7 @@ xess	XeSS
 {0} threads	{0} 个线程
 {0} to look at	{0} 项需关注
 {0} upgraded	升级 {0} 项
-{0} {1} + {0} FG 2×	{0} {1}模式 + {0} 2× 帧生成
+{0} {1} + {2} FG 2×	{0} {1}模式 + {0} 2× 帧生成
 {0} {1}× paused{2}	{0} {1}× 已暂停{2}
 {0} · +{1} more	{0} · 另有 {1} 项
 {0} · Retry	{0} · 重试
